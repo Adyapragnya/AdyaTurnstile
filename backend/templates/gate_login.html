@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="container">
+  <div class="panel" style="max-width:680px;margin-inline:auto">
+    <h2 class="panel-title">Gate Station</h2>
+    <p class="muted">Pick a turnstile device and the side you’ll serve.</p>
+
+    <div style="display:grid;gap:12px;grid-template-columns:1fr;">
+      <label>
+        <div style="margin-bottom:6px">Turnstile</div>
+        <select id="turnstile" class="input"></select>
+      </label>
+
+      <div class="controls" style="margin-top:6px">
+        <button class="btn primary" id="entryBtn">Entry</button>
+        <button class="btn" id="exitBtn">Exit</button>
+      </div>
+      <div id="msg" class="muted"></div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(async function(){
+  const sel = document.getElementById('turnstile');
+  const msg = document.getElementById('msg');
+
+  try {
+    const r = await fetch('/api/turnstiles');
+    const js = await r.json();
+    if (!js.ok) throw new Error(js.error || 'Failed to load');
+    sel.innerHTML = js.data.map(d => `<option value="${d._id}">${d.name} — ${d.base_url||''}</option>`).join('');
+  } catch(e) {
+    msg.textContent = 'Could not load turnstiles.';
+  }
+
+  async function claim(mode){  // mode: 'entry' | 'exit' | 'auto'
+    const body = { turnstile_id: sel.value, mode };
+    const r = await fetch('/gate/start', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body) });
+    const js = await r.json();
+    if(!js.ok){
+      if (r.status === 409) {
+        msg.innerHTML = `Both sides are busy. Entry by <b>${js.entry_by||'-'}</b>, Exit by <b>${js.exit_by||'-'}</b>.`;
+      } else {
+        msg.textContent = js.error || 'Failed to start';
+      }
+      return;
+    }
+    msg.innerHTML = `Armed as <b>${js.assigned_mode.toUpperCase()}</b> on <b>${js.device}</b>. Opening Live…`;
+    location.href = '/gate';
+  }
+
+  document.getElementById('entryBtn').onclick = () => claim('entry');
+  document.getElementById('exitBtn').onclick  = () => claim('exit');
+
+  // Bonus: if user just wants the first free side, call claim('auto') instead.
+  // Uncomment next line to auto-pick on page load:
+  // claim('auto');
+})();
+</script>
+{% endblock %}
+

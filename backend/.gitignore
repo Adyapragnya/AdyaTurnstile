@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+
+# Docker & models
+models/
+*.log
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

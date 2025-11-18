@@ -1,0 +1,131 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/admin_dash.css') }}">
+{% endblock %}
+
+{% block content %}
+<section class="panel">
+    <h2 class="panel-title">SailNext | User Management</h2>
+
+    <div class="controls grid">
+        <div class="left">
+            {% if (session.get('username','')|lower) == PROTECTED_SUPERADMIN_LOWER %}
+            <a class="btn outline back-btn" href="{{ url_for('ctrl.super_dashboard') }}" title="Back to Analytics">
+                <i class="fa-solid fa-arrow-left"></i><span> Back</span>
+            </a>
+            {% endif %}
+
+            <div class="btn-group segmented" role="group" aria-label="User actions">
+                <button id="newUserBtn" class="seg-btn" title="New User">
+                    <i class="fa-solid fa-user-plus"></i><span> New</span>
+                </button>
+                <button id="exportXlsx" class="seg-btn" title="Export Excel">
+                    <i class="fa-solid fa-file-excel"></i><span> Excel</span>
+                </button>
+                <button id="exportPdf" class="seg-btn" title="Export PDF">
+                    <i class="fa-solid fa-file-pdf"></i><span> PDF</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="right">
+            <input id="searchBox" placeholder="Search name/email/contact…" />
+            <select id="pageSize">
+                <option value="5">5 rows</option>
+                <option value="10" selected>10 rows</option>
+                <option value="25">25 rows</option>
+                <option value="50">50 rows</option>
+            </select>
+            <button id="refreshBtn" class="btn">Refresh</button>
+        </div>
+    </div>
+
+    <div class="table-wrap responsive">
+        <table class="pretty-table table-striped table-bordered" id="usersTable">
+            <thead>
+                <tr>
+                    <th data-sort="username">Name</th>
+                    <th data-sort="email">Email</th>
+                    <th data-sort="contact">Contact</th>
+                    <th data-sort="role">Role</th>
+                    <th data-sort="modules">Modules</th>
+                    <th data-sort="active">Active</th>
+                    <th data-sort="locked">Locked</th>
+                    <th data-sort="subscription_start">Sub Start</th>
+                    <th data-sort="subscription_end">Sub End</th>
+                    <th data-sort="last_login_at">Last Login</th>
+                    <th data-sort="bulk_enabled">Bulk</th>
+                    <th style="width:260px">Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <div class="datatable-footer">
+        <div id="tableInfo" class="muted small"></div>
+        <div class="pager">
+            <button id="prevPage" class="btn">&laquo;</button>
+            <span id="pageLabel" class="muted small">Page 1 / 1</span>
+            <button id="nextPage" class="btn">&raquo;</button>
+        </div>
+    </div>
+</section>
+
+<!-- Create/Edit Modal -->
+<div id="userModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3 id="modalTitle">New User</h3>
+            <button id="modalClose" class="icon-btn" aria-label="Close">&times;</button>
+        </div>
+
+        <div class="modal-body">
+            <div id="modalError" class="alert error" style="display:none"></div>
+
+            <form id="userForm" class="bulk-form" style="align-items:flex-start">
+                <input type="hidden" name="_id" />
+
+                <input name="username" placeholder="Name" required />
+                <input name="email" type="email" placeholder="Email" />
+                <input name="contact" placeholder="Contact" />
+
+                <select name="role" required>
+                    <option value="user">User</option>
+                    <option value="supervisor">Supervisor</option>
+                    <option value="admin">Admin</option>
+                </select>
+
+                <!-- Modules (multi) -->
+                <select name="modules" multiple size="5" title="Hold Ctrl/⌘ to multi-select">
+                    <option value="turnstile">Turnstile</option>
+                    <option value="frs">F.R.S</option>
+                    <option value="control">Control (Analytics)</option>
+                    <option value="operator">Operator</option>
+                    <option value="users">User Management</option>
+                </select>
+
+                <input name="sub_start" type="date" placeholder="Subscription Start" />
+                <input name="sub_end" type="date" placeholder="Subscription End" />
+
+                <input name="password" type="password" placeholder="Password" />
+                <input name="confirm" type="password" placeholder="Confirm Password" />
+
+                <label><input type="checkbox" name="active" checked /> Active</label>
+                <label><input type="checkbox" name="locked" /> Locked</label>
+                <label><input type="checkbox" name="bulk_enabled" /> Bulk Enabled</label>
+
+                <button class="btn primary" type="submit">Save</button>
+            </form>
+
+            <p class="small muted">Tip: leave password blank when editing to keep it unchanged.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script type="module" src="{{ url_for('static', filename='js/users.js') }}"></script>
+{% endblock %}

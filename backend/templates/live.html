@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/gate.css') }}">
+<style>
+  /* --- Centered layout helpers (additive; doesn't alter your base CSS) --- */
+  .center-shell {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .center-stack {
+    display: grid;
+    justify-items: center;
+    gap: 12px;
+  }
+
+  .video-wrap.centered {
+    width: min(96vw, 980px);
+    border-radius: 18px;
+  }
+
+  /* status card directly under video, centered */
+  .status-under {
+    width: min(96vw, 980px);
+    margin: 8px auto 0;
+  }
+
+  /* tighter on small screens */
+  @media (max-width: 560px) {
+    .status-under {
+      width: 94vw;
+    }
+
+    .video-wrap.centered {
+      width: 94vw;
+    }
+  }
+</style>
+{% endblock %}
+
+{% block content %}
+<section class="container">
+  <div class="panel center-shell">
+    <h2 class="panel-title">SailNext | Face Portal</h2>
+
+    <!-- Centered stack: video + message -->
+    <div class="center-stack">
+      <div class="video-wrap card-neo oval centered">
+        <video id="video" autoplay playsinline></video>
+
+        <!-- Outside-the-oval dim (JS reads its CSS vars) -->
+        <div class="oval-veil" aria-hidden="true"></div>
+
+        <!-- Verify ring + check effect (triggered by JS) -->
+        <div class="verify-burst vb-rings" aria-hidden="true">
+          <div class="vb-check">
+            <svg viewBox="0 0 120 120">
+              <circle class="vb-circle" cx="60" cy="60" r="52" />
+              <path class="vb-path" d="M34 64 L54 82 L88 42" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Tiny top-left HUD -->
+        <div id="hud" class="capture-hud">Initializing camera…</div>
+      </div>
+
+      <!-- Message/status box (centered) -->
+      <div id="status" class="result-box status-under">Preparing…</div>
+    </div>
+  </div>
+</section>
+
+<!-- Minimal setup modal (shown only if no session saved) -->
+<div id="setupModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h3 id="setupTitle" class="panel-title" style="margin:0">Select turnstile & mode</h3>
+      <button id="setupClose" class="icon-btn" aria-label="Close">×</button>
+    </div>
+
+    <p id="setupMsg" class="muted small">Loading devices…</p>
+
+    <div class="bulk-form" style="margin:10px 0;">
+      <label class="small" for="turnstile">Turnstile</label>
+      <select id="turnstile" style="min-width:220px;">
+        <option value="">Loading…</option>
+      </select>
+    </div>
+
+    <div class="controls">
+      <button class="btn" data-mode="entry" type="button">Use ENTRY</button>
+      <button class="btn" data-mode="exit" type="button">Use EXIT</button>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/gate_live.js') }}" data-mode="{{ gate_mode or 'entry' }}"
+  data-turnstile-id="{{ turnstile_id or '' }}"></script>
+{% endblock %}

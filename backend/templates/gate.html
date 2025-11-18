@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/gate.css') }}">
+{% endblock %}
+
+{% block content %}
+<section class="container">
+  <div class="panel gate-panel clip">
+    <h2 class="panel-title">SailNext | Facial Recognition Verification</h2>
+
+    <!-- One card: video + status (both clipped to the panel) -->
+    <div class="cam-stack">
+      <div class="video-wrap card-neo oval centered in-card">
+        <video id="video" autoplay playsinline></video>
+
+        <!-- outside-the-oval dim; JS reads CSS vars -->
+        <div class="oval-veil" aria-hidden="true"></div>
+
+        <!-- verify check burst (triggered by JS) -->
+        <div class="verify-burst vb-rings" aria-hidden="true">
+          <div class="vb-check">
+            <svg viewBox="0 0 120 120">
+              <circle class="vb-circle" cx="60" cy="60" r="52" />
+              <path class="vb-path" d="M34 64 L54 82 L88 42" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- tiny HUD -->
+        <div id="hud" class="capture-hud">Initializing camera…</div>
+      </div>
+
+      <!-- message/status box (same width as video) -->
+      <div id="status" class="result-box in-card">Preparing…</div>
+    </div>
+  </div>
+</section>
+
+<!-- Minimal setup modal (only shown if no session saved) -->
+<div id="setupModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h3 id="setupTitle" class="panel-title" style="margin:0">Select turnstile & mode</h3>
+      <button id="setupClose" class="icon-btn" aria-label="Close">×</button>
+    </div>
+
+    <p id="setupMsg" class="muted small">Loading devices…</p>
+
+    <div class="bulk-form" style="margin:10px 0;">
+      <label class="small" for="turnstile">Turnstile</label>
+      <select id="turnstile" style="min-width:220px;">
+        <option value="">Loading…</option>
+      </select>
+    </div>
+
+    <div class="controls">
+      <button class="btn" data-mode="entry" type="button">Use ENTRY</button>
+      <button class="btn" data-mode="exit" type="button">Use EXIT</button>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/gate_live.js') }}" data-mode="{{ gate_mode or 'entry' }}"
+  data-turnstile-id="{{ turnstile_id or '' }}"></script>
+{% endblock %}

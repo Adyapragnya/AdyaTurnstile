@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="grid two">
+    <!-- Left: Live Capture -->
+    <div class="panel" id="capturePanel">
+        <h2 class="panel-title">Live Capture</h2>
+
+        <div class="video-wrap card-neo oval in-card">
+            <video id="video" autoplay playsinline></video>
+
+            <!-- Blur + dim everything outside the oval -->
+            <div class="oval-veil" aria-hidden="true"></div>
+
+            <!-- Small HUD -->
+            <div id="hud" class="capture-hud">Initializing camera…</div>
+        </div>
+
+        <div class="controls">
+            <button class="btn" id="autoCapture">Start Auto Capture</button>
+            <button class="btn primary" id="verify">Verify</button>
+            <button class="btn outline" id="startNew">Start New</button>
+        </div>
+    </div>
+
+    <!-- Right: Thumbs + Result -->
+    <div class="panel">
+        <h2 class="panel-title">Result</h2>
+        <div class="thumbs compact">
+            <div class="shot"><canvas id="cLeft"></canvas><span>Left</span></div>
+            <div class="shot"><canvas id="cRight"></canvas><span>Right</span></div>
+            <div class="shot"><canvas id="cFront"></canvas><span>Front</span></div>
+        </div>
+
+        <div id="result" class="result-box">
+            <p>Waiting for verification...</p>
+        </div>
+
+        <!-- Hidden (kept for soft-refresh) -->
+        <section id="peopleSection" hidden>
+            <h3 class="section-title">People in Database</h3>
+            <div class="table-wrap pretty">
+                <table id="peopleTable" class="pretty-table">
+                    <thead>
+                        <tr>
+                            <th>Photo</th>
+                            <th>Name</th>
+                            <th>Company</th>
+                            <th>Purpose</th>
+                            <th>Contact</th>
+                            <th>Address</th>
+                            <th>Email</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/live-extra.css') }}">
+<script src="{{ url_for('static', filename='js/frs-reg.js') }}"></script>
+{% endblock %}

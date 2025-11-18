@@ -1,0 +1,67 @@
+.video-wrap {
+    position: relative;
+    background: #000;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+video {
+    width: 100%;
+    max-height: 65vh;
+    display: block;
+}
+
+video.mirrored {
+    transform: scaleX(-1);
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #0ea5e9;
+    color: #001019;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 700;
+    letter-spacing: .06em;
+}
+
+.controls {
+    margin: 12px 0;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.status {
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: #111827;
+    color: #e5e7eb;
+}
+
+.status.ok {
+    background: #052e1a;
+    color: #86efac;
+}
+
+.status.warn {
+    background: #312405;
+    color: #fde68a;
+}
+
+.status.bad {
+    background: #3b0d0d;
+    color: #fecaca;
+}
+
+.shot {
+    margin-top: 10px;
+}
+
+.shot img {
+    max-width: 220px;
+    border-radius: 10px;
+    display: block;
+}

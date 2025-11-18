@@ -1,0 +1,163 @@
+/* Operator dashboard specific styles
+   Relies on base layout + cards + modal styles from admin_dash.css
+*/
+
+.operator-panel {
+    padding: 8px 6px;
+    font-size: 14px;
+}
+
+/* Header */
+.operator-panel .dash-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.operator-panel .panel-title {
+    font-size: 20px;
+    margin: 0;
+}
+
+.operator-panel #opDate {
+    font-size: 12px;
+}
+
+/* KPI cards: small, flat, responsive grid */
+.operator-panel #summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 8px;
+}
+
+.operator-panel .card.kpi {
+    background: #3d2f7a;
+    /* solid, no gradient */
+    color: #fff;
+    border-radius: 10px;
+    padding: 8px 10px;
+    min-height: 64px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.operator-panel .kpi-title {
+    font-size: 11px;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+.operator-panel .kpi-value {
+    font-size: 18px;
+    font-weight: 800;
+    margin-top: 2px;
+}
+
+/* Charts: compact and stack on small screens */
+.operator-panel .charts-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+}
+
+@media (min-width: 800px) {
+    .operator-panel .charts-row {
+        grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    }
+}
+
+.operator-panel .chart-card .card-head h3 {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Constrain chart height and center canvases */
+.operator-panel .chart-card .card-body {
+    padding: 6px 8px;
+    height: 180px;
+    max-height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.operator-panel .chart-card canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* Make the doughnut chart a bit smaller and centered */
+#chartSummary {
+    max-width: 260px;
+}
+
+/* Table section */
+.operator-panel .card-table {
+    margin-top: 10px;
+}
+
+.operator-panel .card-table .card-head h3 {
+    font-size: 14px;
+    margin: 0;
+}
+
+.operator-panel .table-wrap {
+    overflow-x: auto;
+    /* horizontal scroll on very small screens */
+}
+
+/* Scan button inside table */
+.btn-scan-qr {
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: none;
+    background: #ff7a1a;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.btn-scan-qr:hover {
+    filter: brightness(1.08);
+}
+
+/* Smaller typography on very small screens */
+@media (max-width: 360px) {
+    .operator-panel {
+        font-size: 12px;
+    }
+
+    .operator-panel .kpi-value {
+        font-size: 16px;
+    }
+}
+
+/* QR modal tweaks (re-use global .modal-overlay/.modal styles) */
+
+#qrModal .modal {
+    max-width: 420px;
+    width: 92%;
+}
+
+#qrVideo {
+    width: 100%;
+    max-height: 220px;
+    border-radius: 8px;
+    background: #000;
+}
+
+#qrCanvas {
+    display: none;
+}
+
+#qrPerson {
+    border-radius: 8px;
+    padding: 6px 8px;
+    background: rgba(255, 255, 255, 0.04);
+}

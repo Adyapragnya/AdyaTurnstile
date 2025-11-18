@@ -1,0 +1,243 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/admin_users.css') }}">
+{% endblock %}
+
+{% block content %}
+<section class="panel">
+  <h2 class="panel-title">SailNext | Turnstiles</h2>
+
+  <div class="controls grid">
+    <div class="left">
+      <a class="btn outline back-btn" href="{{ url_for('turn.gate_login') }}"><i
+          class="fa-solid fa-arrow-left"></i><span> Back</span></a>
+      <div class="btn-group segmented">
+        <button id="btnNew" class="seg-btn"><i class="fa-solid fa-plus"></i><span> New Turnstile</span></button>
+      </div>
+    </div>
+    <div class="right">
+      <input id="searchBox" placeholder="Search by name or URL…">
+      <button id="btnRefresh" class="btn">Refresh</button>
+    </div>
+  </div>
+
+  <div class="table-wrap responsive">
+    <table class="pretty-table table-striped table-bordered" id="tsTable">
+      <thead>
+        <tr>
+          <th data-sort="name">Name</th>
+          <th data-sort="base_url">Device URL</th>
+          <th data-sort="pin_entry">Entry Pin</th>
+          <th data-sort="pin_exit">Exit Pin</th>
+          <th data-sort="toggle_sec">Toggle (s)</th>
+          <th data-sort="active">Active</th>
+          <th style="width:280px">Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div class="datatable-footer">
+    <div id="tableInfo" class="muted small"></div>
+    <div class="pager">
+      <button id="prevPage" class="btn">&laquo;</button>
+      <span id="pageLabel" class="muted small">Page 1 / 1</span>
+      <button id="nextPage" class="btn">&raquo;</button>
+    </div>
+  </div>
+</section>
+
+<!-- Create/Edit Modal -->
+<div id="tsModal" class="modal hidden" aria-hidden="true">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h3 id="tsTitle">New Turnstile</h3>
+      <button id="tsClose" class="icon-btn" aria-label="Close">&times;</button>
+    </div>
+    <div class="modal-body">
+      <div id="tsErr" class="alert error" style="display:none"></div>
+      <form id="tsForm" class="bulk-form" style="align-items:flex-start">
+        <input type="hidden" name="_id">
+        <input name="name" placeholder="Name" required>
+        <input name="base_url" placeholder="Device URL (e.g., http://192.168.1.172:5000)" required>
+        <input name="pin_entry" placeholder="GPIO pin for Entry" required>
+        <input name="pin_exit" placeholder="GPIO pin for Exit" required>
+        <input name="toggle_sec" type="number" min="1" step="1" placeholder="Toggle seconds" value="1" required>
+        <select name="active">
+          <option value="true" selected>Active</option>
+          <option value="false">Inactive</option>
+        </select>
+        <button class="btn primary" type="submit">Save</button>
+      </form>
+      <p class="small muted">“Test Entry/Exit” pings the relay through the server so it also works in offline LANs.</p>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  (() => {
+    const table = document.getElementById('tsTable');
+    const tbody = table.querySelector('tbody');
+    const btnNew = document.getElementById('btnNew');
+    const btnRefresh = document.getElementById('btnRefresh');
+    const searchBox = document.getElementById('searchBox');
+
+    const modal = document.getElementById('tsModal');
+    const closeBtn = document.getElementById('tsClose');
+    const form = document.getElementById('tsForm');
+    const errBox = document.getElementById('tsErr');
+    const titleEl = document.getElementById('tsTitle');
+
+    let rows = [], page = 1, pageSize = 10, sortKey = 'name', sortDir = 'asc', q = '';
+
+    function showModal(edit = false, data = null) {
+      titleEl.textContent = edit ? 'Edit Turnstile' : 'New Turnstile';
+      errBox.style.display = 'none'; errBox.textContent = '';
+      form.reset(); form._id.value = '';
+      if (edit && data) {
+        form._id.value = data._id;
+        form.name.value = data.name || '';
+        form.base_url.value = data.base_url || '';
+        form.pin_entry.value = data.pin_entry ?? '';
+        form.pin_exit.value = data.pin_exit ?? '';
+        form.toggle_sec.value = data.toggle_sec ?? 1;
+        form.active.value = data.active ? 'true' : 'false';
+      }
+      modal.classList.remove('hidden');
+    }
+    function hideModal() { modal.classList.add('hidden'); }
+
+    btnNew.onclick = () => showModal(false);
+    closeBtn.onclick = hideModal;
+    window.addEventListener('keydown', e => { if (e.key === 'Escape') hideModal(); });
+
+    async function load() {
+      tbody.innerHTML = `<tr><td colspan="7">Loading…</td></tr>`;
+      const r = await fetch('/api/turnstiles');
+      const js = await r.json().catch(() => ({ ok: false }));
+      if (!js.ok) { tbody.innerHTML = `<tr><td colspan="7">Failed to load</td></tr>`; return; }
+      rows = (js.data || []);
+      apply();
+    }
+
+    function apply() {
+      let list = rows.filter(r => {
+        if (!q) return true;
+        const s = (r.name || '') + ' ' + (r.base_url || '');
+        return s.toLowerCase().includes(q);
+      });
+      list.sort((a, b) => {
+        const A = (a[sortKey] ?? '').toString().toLowerCase();
+        const B = (b[sortKey] ?? '').toString().toLowerCase();
+        return (sortDir === 'asc') ? (A < B ? -1 : A > B ? 1 : 0) : (A > B ? -1 : A < B ? 1 : 0);
+      });
+      const total = list.length, maxPage = Math.max(1, Math.ceil(total / pageSize));
+      page = Math.min(page, maxPage);
+      const start = (page - 1) * pageSize;
+      render(list.slice(start, start + pageSize));
+      document.getElementById('pageLabel').textContent = `Page ${page} / ${maxPage}`;
+      document.getElementById('tableInfo').textContent = total ? `Showing ${start + 1}-${Math.min(start + pageSize, total)} of ${total}` : 'No results';
+      document.getElementById('prevPage').disabled = page <= 1;
+      document.getElementById('nextPage').disabled = page >= maxPage;
+    }
+
+    function td(label, v) { return `<td data-label="${label}">${v ?? ''}</td>`; }
+
+    function render(list) {
+      tbody.innerHTML = list.map(r => `
+      <tr>
+        ${td('Name', r.name || '')}
+        ${td('Device URL', r.base_url || '')}
+        ${td('Entry Pin', r.pin_entry)}
+        ${td('Exit Pin', r.pin_exit)}
+        ${td('Toggle (s)', r.toggle_sec)}
+        ${td('Active', r.active ? 'Yes' : 'No')}
+        <td data-label="Actions">
+          <div class="row-actions">
+            <button class="seg-mini" data-test-entry="${r._id}"><i class="fa-solid fa-door-open"></i><span> Test Entry</span></button>
+            <button class="seg-mini" data-test-exit="${r._id}"><i class="fa-solid fa-person-walking-arrow-right"></i><span> Test Exit</span></button>
+            <button class="seg-mini" data-edit="${r._id}"><i class="fa-solid fa-pen"></i><span> Edit</span></button>
+            <button class="seg-mini danger" data-del="${r._id}"><i class="fa-solid fa-trash"></i><span> Delete</span></button>
+          </div>
+        </td>
+      </tr>
+    `).join('');
+
+      tbody.querySelectorAll('[data-edit]').forEach(b => b.onclick = () => {
+        const id = b.getAttribute('data-edit'); const row = rows.find(x => x._id === id); if (row) showModal(true, row);
+      });
+      tbody.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => {
+        const id = b.getAttribute('data-del');
+        if (!confirm('Delete this turnstile?')) return;
+        const r = await fetch(`/api/turnstiles/${id}`, { method: 'DELETE' });
+        const js = await r.json().catch(() => ({ ok: false }));
+        if (!js.ok) alert(js.error || 'Failed'); else load();
+      });
+
+      // Updated trigger: call the real backend route /api/turnstiles/<id>/pulse
+      tbody.querySelectorAll('[data-test-entry]').forEach(b => b.onclick = () => trigger(b.getAttribute('data-test-entry'), 'entry'));
+      tbody.querySelectorAll('[data-test-exit]').forEach(b => b.onclick = () => trigger(b.getAttribute('data-test-exit'), 'exit'));
+    }
+
+    async function trigger(turnstile_id, mode) {
+      try {
+        const r = await fetch(`/api/turnstiles/${turnstile_id}/pulse?where=${encodeURIComponent(mode)}`, { method: 'POST' });
+        const js = await r.json().catch(() => ({ ok: false }));
+        if (!r.ok || js.ok === false) { alert(js.error || 'Trigger failed'); return; }
+        alert(`Pulse sent on pin ${js.pin} for ${js.seconds}s`);
+      } catch (ex) {
+        alert('Trigger failed');
+      }
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      errBox.style.display = 'none'; errBox.textContent = '';
+      const id = form._id.value || '';
+      const payload = {
+        name: form.name.value.trim(),
+        base_url: form.base_url.value.trim(),
+        pin_entry: parseInt(form.pin_entry.value, 10),
+        pin_exit: parseInt(form.pin_exit.value, 10),
+        toggle_sec: Math.max(1, parseInt(form.toggle_sec.value, 10)),
+        active: form.active.value === 'true'
+      };
+      try {
+        const r = await fetch(id ? `/api/turnstiles/${id}` : '/api/turnstiles', {
+          method: id ? 'PATCH' : 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const js = await r.json();
+        if (!js.ok) throw new Error(js.error || 'Save failed');
+        hideModal(); load();
+      } catch (ex) {
+        errBox.textContent = ex.message || 'Network error';
+        errBox.style.display = 'block';
+      }
+    });
+
+    table.querySelectorAll('th[data-sort]').forEach(th => {
+      th.addEventListener('click', () => {
+        const key = th.getAttribute('data-sort');
+        if (sortKey === key) sortDir = (sortDir === 'asc' ? 'desc' : 'asc'); else { sortKey = key; sortDir = 'asc'; }
+        table.querySelectorAll('th[data-sort]').forEach(x => x.classList.remove('sort-asc', 'sort-desc'));
+        th.classList.add(sortDir === 'asc' ? 'sort-asc' : 'sort-desc');
+        apply();
+      });
+    });
+
+    document.getElementById('prevPage').onclick = () => { if (page > 1) { page--; apply(); } };
+    document.getElementById('nextPage').onclick = () => { page++; apply(); };
+
+    searchBox.addEventListener('input', () => { q = (searchBox.value || '').trim().toLowerCase(); page = 1; apply(); });
+    btnRefresh.onclick = load;
+
+    load();
+  })();
+</script>
+{% endblock %}

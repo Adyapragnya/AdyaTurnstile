@@ -1,0 +1,15 @@
+# /srv/sailnext/Caddyfile
+# Internal Caddy — no TLS here. Listens only behind docker-compose on :8080.
+:8080 {
+    reverse_proxy sailnext_app:8000
+    encode gzip
+    header {
+        Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+    }
+    log
+}
+
+# hit by IP → redirect to your domain (clean)
+http://91.108.110.124 {
+    redir https://sailnext.adyapragnya.in{uri}
+}

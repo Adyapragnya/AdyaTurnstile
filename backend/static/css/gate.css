@@ -1,0 +1,549 @@
+/* =========================== Face Portal — App Styles (Responsive) =========================== */
+/* ---------- Design tokens ---------- */
+:root {
+    --bg: #0a0f1e;
+    --panel: #0f172a;
+    --panel-2: #0b1224;
+    --text: #e8f0ff;
+    --muted: #9fb1d1;
+    --border: #22304a;
+    --accent: #22d3ee;
+    --accent-2: #2dd4bf;
+    --success: #22c55e;
+    --danger: #ef4444;
+    --shadow: 0 10px 30px rgba(0, 0, 0, .35);
+    --radius: 18px;
+    --space-1: clamp(6px, .6vw, 10px);
+    --space-2: clamp(10px, 1vw, 14px);
+    --space-3: clamp(14px, 1.6vw, 18px);
+    --space-4: clamp(18px, 2vw, 24px);
+    --fs-12: clamp(11px, .85vw, 12px);
+    --fs-14: clamp(12.5px, .95vw, 14px);
+    --fs-16: clamp(13.5px, 1.05vw, 16px);
+    --fs-18: clamp(15px, 1.2vw, 18px);
+    --fs-22: clamp(17px, 1.6vw, 22px);
+}
+
+/* ---------- Base ---------- */
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    margin: 0;
+    font-family: Inter, ui-sans-serif, system-ui, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    font-size: var(--fs-16);
+    color: var(--text);
+    background: radial-gradient(1200px 700px at 20% -10%, #0b1430 0%, var(--bg) 60%) fixed;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+}
+
+a {
+    color: inherit;
+    text-decoration: none
+}
+
+a:hover {
+    text-decoration: underline
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important
+    }
+}
+
+/* ---------- Layout ---------- */
+.container {
+    padding: clamp(14px, 2vw, 24px);
+    margin: 0 auto
+}
+
+.panel {
+    background: linear-gradient(180deg, rgba(15, 23, 42, .9), rgba(10, 16, 30, .9));
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: var(--space-3);
+    box-shadow: var(--shadow);
+}
+
+.panel-title {
+    margin: 4px 0 14px 2px;
+    font-size: var(--fs-22)
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    background: linear-gradient(180deg, #0e1a32, #0a162b);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 10px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform .06s ease, border-color .2s ease, box-shadow .2s ease, background .2s ease;
+    box-shadow: 0 2px 0 rgba(0, 0, 0, .35);
+    white-space: nowrap;
+    touch-action: manipulation;
+}
+
+.btn:hover {
+    border-color: var(--accent);
+    box-shadow: 0 6px 16px rgba(34, 211, 238, .12)
+}
+
+.btn:active {
+    transform: translateY(1px)
+}
+
+.btn.primary {
+    background: linear-gradient(180deg, #22d3ee, #14b8a6);
+    color: #062222;
+    border-color: #0ea5a0
+}
+
+.btn.outline {
+    background: transparent
+}
+
+.btn.btn-sm {
+    padding: 6px 10px;
+    font-size: 12px
+}
+
+/* ---------- Controls ---------- */
+.controls {
+    display: flex;
+    gap: 12px;
+    margin: 14px 0 12px;
+    flex-wrap: wrap
+}
+
+@media (pointer:coarse) {
+    .controls {
+        gap: 10px
+    }
+}
+
+@media (max-width:520px) {
+    .controls .btn {
+        flex: 1 1 auto
+    }
+}
+
+/* ---------- Video + HUD ---------- */
+.video-wrap {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #0a1426;
+    border: 1px solid var(--border)
+}
+
+video {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    min-height: clamp(180px, 32vw, 360px)
+}
+
+.card-neo {
+    background: linear-gradient(180deg, rgba(255, 255, 255, .02), rgba(255, 255, 255, 0));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .05)
+}
+
+.capture-hud {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: rgba(6, 14, 26, .55);
+    border: 1px solid rgba(255, 255, 255, .10);
+    color: #dbe9ff;
+    padding: 4px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    line-height: 1;
+    pointer-events: none;
+    backdrop-filter: blur(3px);
+    opacity: .95;
+}
+
+video.mirrored {
+    transform: scaleX(-1)
+}
+
+.mirrored {
+    transform-origin: center
+}
+
+/* ---------- Oval camera overlay ---------- */
+.video-wrap.oval {
+    --cx: 50%;
+    --cy: 50%;
+    --rx: 37%;
+    --ry: 73%
+}
+
+.oval-veil {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(ellipse var(--rx) var(--ry) at var(--cx) var(--cy), rgba(0, 0, 0, 0) 64%, rgba(0, 0, 0, .55) 65%);
+}
+
+/* ---------- Verify burst animation ---------- */
+.verify-burst {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    pointer-events: none;
+    opacity: 0
+}
+
+.verify-burst.show {
+    animation: vb-fade 900ms ease forwards
+}
+
+@keyframes vb-fade {
+    0% {
+        opacity: 0
+    }
+
+    10% {
+        opacity: 1
+    }
+
+    70% {
+        opacity: 1
+    }
+
+    100% {
+        opacity: 0
+    }
+}
+
+.vb-check {
+    width: min(30vmin, 160px);
+    aspect-ratio: 1;
+    position: relative
+}
+
+.vb-check svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    overflow: visible
+}
+
+.vb-circle {
+    stroke: var(--success);
+    stroke-width: 8;
+    fill: rgba(34, 197, 94, .12);
+    filter: drop-shadow(0 0 18px rgba(34, 197, 94, .45));
+    transform-origin: center;
+    animation: vb-pop 520ms cubic-bezier(.2, .9, .2, 1) both
+}
+
+.vb-path {
+    stroke: #b7ffcc;
+    stroke-width: 10;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 120;
+    stroke-dashoffset: 120;
+    animation: vb-draw 420ms 120ms ease-out forwards;
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, .45))
+}
+
+@keyframes vb-pop {
+    0% {
+        transform: scale(.6);
+        opacity: .5
+    }
+
+    60% {
+        transform: scale(1.08)
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1
+    }
+}
+
+@keyframes vb-draw {
+    to {
+        stroke-dashoffset: 0
+    }
+}
+
+.vb-rings::before,
+.vb-rings::after {
+    content: "";
+    position: absolute;
+    border: 2px solid rgba(34, 197, 94, .35);
+    border-radius: 50%;
+    inset: calc(50% - 2px) auto auto calc(50% - 2px);
+    width: 4px;
+    height: 4px;
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0;
+}
+
+.verify-burst.show.vb-rings::before {
+    animation: vb-ring 700ms 120ms ease-out forwards
+}
+
+.verify-burst.show.vb-rings::after {
+    animation: vb-ring 900ms 180ms ease-out forwards
+}
+
+@keyframes vb-ring {
+    0% {
+        opacity: .55;
+        transform: translate(-50%, -50%) scale(.6)
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(3.2)
+    }
+}
+
+/* ---------- Result / status card ---------- */
+.result-box {
+    border-radius: 14px;
+    padding: 16px;
+    border: 1px solid var(--border);
+    background: linear-gradient(180deg, rgba(255, 255, 255, .02), rgba(255, 255, 255, .01));
+}
+
+.result-ok {
+    border-color: rgba(34, 197, 94, .5);
+    background: linear-gradient(180deg, rgba(34, 197, 94, .10), rgba(34, 197, 94, .04))
+}
+
+.result-bad {
+    border-color: rgba(239, 68, 68, .6);
+    background: linear-gradient(180deg, rgba(239, 68, 68, .10), rgba(239, 68, 68, .04))
+}
+
+.result-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    flex-wrap: wrap
+}
+
+.badge-verified,
+.badge-fail {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-weight: 700
+}
+
+.badge-verified {
+    background: rgba(34, 197, 94, .18);
+    color: #b4f5c8;
+    border: 1px solid rgba(34, 197, 94, .35)
+}
+
+.badge-fail {
+    background: rgba(239, 68, 68, .18);
+    color: #ffc7c7;
+    border: 1px solid rgba(239, 68, 68, .35)
+}
+
+/* ---------- Modal ---------- */
+.modal {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(0, 0, 0, .45);
+    z-index: 60
+}
+
+.modal.hidden {
+    display: none
+}
+
+.modal-content {
+    width: min(720px, 92vw);
+    background: linear-gradient(180deg, rgba(15, 23, 42, .96), rgba(10, 16, 30, .96));
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: var(--shadow);
+}
+
+.modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px
+}
+
+.icon-btn {
+    background: transparent;
+    border: none;
+    color: var(--muted);
+    font-size: 26px;
+    cursor: pointer
+}
+
+.bulk-form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center
+}
+
+input {
+    background: #0c1424;
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 10px 12px;
+    border-radius: 10px;
+    width: 100%
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(34, 211, 238, .15)
+}
+
+.hidden {
+    display: none !important
+}
+
+.alert.error {
+    color: #fecaca;
+    margin: 8px 0 12px
+}
+
+.muted {
+    color: var(--muted)
+}
+
+.small {
+    font-size: 12px
+}
+
+/* ======================= RESPONSIVE ADD-ON ======================= */
+/* width controller so video + status always match */
+.cam-stack {
+    width: min(96vw, 980px);
+    margin: 0 auto;
+    display: grid;
+    gap: 12px;
+}
+
+.cam-stack>.video-wrap.centered,
+.cam-stack>#status {
+    width: 100%
+}
+
+@media (max-width:560px) {
+    .cam-stack {
+        width: 94vw;
+        gap: 10px
+    }
+}
+
+#status {
+    margin: 8px auto 0
+}
+
+.video-wrap.centered video {
+    min-height: clamp(240px, 48vh, 560px);
+    object-fit: cover
+}
+
+/* keep oval centered; relax on smaller screens for better fit */
+.video-wrap.oval {
+    --cx: 50%;
+    --cy: 50%
+}
+
+@media (max-width:1024px) {
+    .video-wrap.oval {
+        --rx: 44%;
+        --ry: 56%
+    }
+}
+
+@media (max-width:640px) {
+    .video-wrap.oval {
+        --rx: 48%;
+        --ry: 48%
+    }
+}
+
+/* tighten panel padding on tablets */
+@media (max-width:1024px) {
+    .panel {
+        padding: clamp(12px, 2.4vw, 16px)
+    }
+}
+
+/* modal safety on tiny screens */
+@media (max-width:480px) {
+    .modal-content {
+        width: 94vw;
+        max-height: 86vh;
+        overflow: auto;
+        border-radius: 12px;
+        padding: 14px
+    }
+}
+
+/* header compact on phones (if present in base layout) */
+@media (max-width:560px) {
+
+    .app-header,
+    .topnav {
+        padding: 10px 12px;
+        gap: 8px
+    }
+}
+
+/* super small: keep text readable */
+@media (max-width:360px) {
+    :root {
+        --space-1: 6px;
+        --space-2: 8px;
+        --space-3: 12px
+    }
+
+    .panel-title {
+        font-size: 17px
+    }
+
+    .btn.btn-sm {
+        padding: 6px 8px
+    }
+
+    .capture-hud {
+        font-size: 10px;
+        padding: 3px 6px
+    }
+}
+
+/* ----- END OF FILE ----- */

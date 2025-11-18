@@ -1,0 +1,284 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<style>
+    /* ===== Space Gradient + Glassmorphism (all text white) ===== */
+
+    :root {
+        --glass-bg: rgba(255, 255, 255, .06);
+        --glass-brd: rgba(255, 255, 255, .22);
+        --glass-brd-strong: rgba(255, 255, 255, .32);
+        --glow-cyan: 0 10px 30px rgba(72, 213, 255, .18);
+        --glow-violet: 0 10px 30px rgba(140, 92, 255, .18);
+    }
+
+    /* Page wrapper */
+    body.options-page {
+        overflow: hidden;
+    }
+
+    .options-wrap {
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        /* Deep space gradient (top-left cyan → bottom-right violet) */
+        background:
+            radial-gradient(1200px 800px at 10% -10%, #0d1a31 0%, transparent 60%),
+            radial-gradient(900px 700px at 85% 15%, rgba(82, 47, 161, .25) 0%, transparent 60%),
+            linear-gradient(135deg, #0b1224 0%, #0a1121 38%, #0a0f1e 70%, #0a0d1a 100%) fixed;
+        padding: clamp(12px, 3vw, 32px);
+        position: relative;
+        isolation: isolate;
+        color: #fff;
+        /* <-- all text white by default */
+    }
+
+    /* Soft star specks */
+    .options-wrap::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 0;
+        background:
+            radial-gradient(1.6px 1.6px at 8% 20%, #fff 45%, transparent 46%),
+            radial-gradient(1.4px 1.4px at 28% 12%, #fff 45%, transparent 46%),
+            radial-gradient(1.8px 1.8px at 64% 26%, #fff 45%, transparent 46%),
+            radial-gradient(1.5px 1.5px at 86% 18%, #fff 45%, transparent 46%),
+            radial-gradient(1.4px 1.4px at 22% 82%, #fff 45%, transparent 46%),
+            radial-gradient(1.6px 1.6px at 74% 84%, #fff 45%, transparent 46%);
+        opacity: .5;
+    }
+
+    /* Glass shell */
+    .options-shell {
+        width: min(1200px, 96vw);
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-brd);
+        border-radius: 20px;
+        padding: clamp(14px, 2.6vw, 28px);
+        box-shadow: 0 16px 60px rgba(0, 0, 0, .55), inset 0 1px 0 rgba(255, 255, 255, .08);
+        max-height: calc(100dvh - 2 * clamp(12px, 3vw, 32px));
+        overflow: auto;
+        backdrop-filter: blur(10px) saturate(1.25);
+        -webkit-backdrop-filter: blur(10px) saturate(1.25);
+        position: relative;
+        z-index: 1;
+        color: #fff;
+        /* ensure all text is white inside */
+    }
+
+    /* Headings & subtitle */
+    .options-title {
+        text-align: center;
+        color: #fff;
+        text-transform: uppercase;
+        font-weight: 900;
+        letter-spacing: .5px;
+        font-size: clamp(22px, 3.2vw, 42px);
+        text-shadow: 0 2px 24px rgba(255, 255, 255, .18);
+        margin: 2px 0 6px;
+    }
+
+    .options-sub {
+        text-align: center;
+        color: #fff;
+        opacity: .9;
+        margin: 0 0 18px;
+    }
+
+    /* Logged-in pill */
+    .row-hint {
+        display: flex;
+        justify-content: center;
+        margin: 4px 0 14px;
+    }
+
+    .row-hint .pill {
+        background: rgba(255, 255, 255, .10);
+        border: 1px solid var(--glass-brd);
+        border-radius: 999px;
+        padding: 6px 12px;
+        color: #fff;
+        backdrop-filter: blur(6px);
+    }
+
+    /* Grid */
+    .grid4 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px;
+    }
+
+    @media (max-width:1200px) {
+        .grid4 {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    @media (max-width:900px) {
+        .grid4 {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width:560px) {
+        .grid4 {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    /* Glass cards */
+    .opt-card {
+        background: linear-gradient(180deg, rgba(255, 255, 255, .12), rgba(255, 255, 255, .06));
+        border: 1px solid var(--glass-brd);
+        border-radius: 16px;
+        padding: clamp(12px, 2vw, 18px);
+        color: #fff;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+        transition: transform .14s ease, box-shadow .18s ease, border-color .18s ease, background .18s ease;
+        box-shadow: 0 10px 28px rgba(0, 0, 0, .35), var(--glow-cyan), var(--glow-violet);
+        backdrop-filter: blur(8px) saturate(1.15);
+        -webkit-backdrop-filter: blur(8px) saturate(1.15);
+    }
+
+    .opt-card:hover,
+    .opt-card:focus-within {
+        transform: translateY(-2px);
+        border-color: var(--glass-brd-strong);
+        background: linear-gradient(180deg, rgba(255, 255, 255, .18), rgba(255, 255, 255, .10));
+        box-shadow:
+            0 14px 34px rgba(0, 0, 0, .45),
+            0 0 0 1px rgba(255, 255, 255, .12) inset,
+            0 0 32px rgba(72, 213, 255, .20),
+            0 0 32px rgba(140, 92, 255, .16);
+    }
+
+    .opt-hero {
+        width: 100%;
+        max-width: 240px;
+        aspect-ratio: 4/3;
+        object-fit: contain;
+        margin: 2px 0 8px;
+        filter: drop-shadow(0 10px 22px rgba(0, 0, 0, .35));
+    }
+
+    .opt-title {
+        font-size: clamp(16px, 2.2vw, 24px);
+        font-weight: 800;
+        text-transform: uppercase;
+        color: #fff;
+    }
+
+    .opt-desc {
+        color: #fff;
+        opacity: .9;
+        font-size: small;
+        font-family: cursive;
+    }
+
+    /* Gradient glass button */
+    .opt-btn {
+        margin-top: 6px;
+        padding: 10px 14px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, .45);
+        background:
+            linear-gradient(90deg, rgba(72, 213, 255, .95) 0%, rgba(140, 92, 255, .95) 100%);
+        color: #ffffff;
+        font-weight: 800;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        box-shadow: 0 2px 0 rgba(0, 0, 0, .35), 0 8px 22px rgba(72, 213, 255, .22);
+        transition: transform .06s ease, filter .18s ease, box-shadow .18s ease;
+        backdrop-filter: blur(6px);
+    }
+
+    .opt-btn:hover {
+        filter: brightness(1.06) saturate(1.08);
+        box-shadow: 0 12px 28px rgba(140, 92, 255, .28);
+        text-decoration: none;
+    }
+
+    .opt-btn:active {
+        transform: translateY(1px);
+    }
+
+    .opt-btn:focus {
+        outline: 2px solid rgba(255, 255, 255, .85);
+        outline-offset: 2px;
+    }
+</style>
+{% endblock %}
+
+
+{# Hide the top nav entirely on this page #}
+{% block header %}{% endblock %}
+{% block body_class %}options-page{% endblock %}
+{% block main_class %}options-main{% endblock %}
+
+{% block content %}
+<section class="options-wrap">
+    <div class="options-shell" role="region" aria-label="Module selection">
+        <h1 class="options-title">Welcome to SailNext</h1>
+        <p class="options-sub">Select the area you want to work in, and move seamlessly
+            between tasks—use Logout at any time to return to this hub.</p>
+
+        {% if session.get('logged_in') %}
+        <div class="row-hint">
+            <div class="pill">Signed in as <b>{{ session.get('username') }}</b></div>
+        </div>
+        {% endif %}
+
+        <div class="grid4">
+            <div class="opt-card">
+                <div class="opt-title">Turnstile</div>
+                <img class="opt-hero" src="{{ url_for('static', filename='assets/turnstile.png') }}" alt="Turnstile">
+                <div class="opt-desc">Secure Access Orchestration</div>
+                <a class="opt-btn" href="{{ url_for('login_module', module='turnstile') }}">Explore <span
+                        class="fa-solid fa-arrow-right"></span></a>
+            </div>
+
+            <div class="opt-card">
+                <div class="opt-title">F.R.S</div>
+                <img class="opt-hero" src="{{ url_for('static', filename='assets/frs.png') }}" alt="FRS">
+                <div class="opt-desc">Biometric Identity Registry</div>
+                <a class="opt-btn" href="{{ url_for('login_module', module='frs') }}">Explore <span
+                        class="fa-solid fa-arrow-right"></span></a>
+            </div>
+
+            <div class="opt-card">
+                <div class="opt-title">Control Room</div>
+                <img class="opt-hero" src="{{ url_for('static', filename='assets/control.png') }}" alt="Control Room">
+                <div class="opt-desc">Real-Time Operations Intelligence</div>
+                <a class="opt-btn" href="{{ url_for('login_module', module='control-room') }}">Explore <span
+                        class="fa-solid fa-arrow-right"></span></a>
+            </div>
+
+            <div class="opt-card">
+                <div class="opt-title">Operator</div>
+                <img class="opt-hero" src="{{ url_for('static', filename='assets/supadmin.png') }}" alt="Operator">
+                <div class="opt-desc">Command & Compliance Console</div>
+                <a class="opt-btn" href="{{ url_for('login_module', module='operator') }}">Explore <span
+                        class="fa-solid fa-arrow-right"></span></a>
+            </div>
+        </div>
+        <br>
+
+        <p class="footer-text" style="text-align: center;">
+            Copyright ©
+            <script>document.write(new Date().getFullYear());</script>
+            All rights reserved to
+            <a href="https://www.adyapragnya.com/" target="_blank" rel="noopener">Adyapragnya Technologies Pvt. Ltd.</a>
+        </p>
+    </div>
+
+
+</section>
+{% endblock %}

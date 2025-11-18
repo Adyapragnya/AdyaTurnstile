@@ -1,0 +1,2476 @@
+[
+    {
+        "label": "setup",
+        "importPath": "distutils.core",
+        "description": "distutils.core",
+        "isExtraImport": true,
+        "detail": "distutils.core",
+        "documentation": {}
+    },
+    {
+        "label": "Extension",
+        "importPath": "distutils.core",
+        "description": "distutils.core",
+        "isExtraImport": true,
+        "detail": "distutils.core",
+        "documentation": {}
+    },
+    {
+        "label": "cythonize",
+        "importPath": "Cython.Build",
+        "description": "Cython.Build",
+        "isExtraImport": true,
+        "detail": "Cython.Build",
+        "documentation": {}
+    },
+    {
+        "label": "build_ext",
+        "importPath": "Cython.Distutils",
+        "description": "Cython.Distutils",
+        "isExtraImport": true,
+        "detail": "Cython.Distutils",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "os,",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os.",
+        "description": "os.",
+        "detail": "os.",
+        "documentation": {}
+    },
+    {
+        "label": "io",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "io",
+        "description": "io",
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Iterable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Flask",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "redirect",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "url_for",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "session",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "jsonify",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "send_file",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "abort",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "Blueprint",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "current_app",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "session",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "redirect",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "url_for",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "abort",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "Blueprint",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "current_app",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "jsonify",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "send_file",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "session",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "url_for",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "redirect",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "Blueprint",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "jsonify",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "current_app",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "Blueprint",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "jsonify",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "current_app",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "session",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "redirect",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "url_for",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "Flask",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "jsonify",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "Blueprint",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "abort",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "current_app",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "jsonify",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "redirect",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "session",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "url_for",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "CORS",
+        "importPath": "flask_cors",
+        "description": "flask_cors",
+        "isExtraImport": true,
+        "detail": "flask_cors",
+        "documentation": {}
+    },
+    {
+        "label": "CORS",
+        "importPath": "flask_cors",
+        "description": "flask_cors",
+        "isExtraImport": true,
+        "detail": "flask_cors",
+        "documentation": {}
+    },
+    {
+        "label": "ProxyFix",
+        "importPath": "werkzeug.middleware.proxy_fix",
+        "description": "werkzeug.middleware.proxy_fix",
+        "isExtraImport": true,
+        "detail": "werkzeug.middleware.proxy_fix",
+        "documentation": {}
+    },
+    {
+        "label": "generate_password_hash",
+        "importPath": "werkzeug.security",
+        "description": "werkzeug.security",
+        "isExtraImport": true,
+        "detail": "werkzeug.security",
+        "documentation": {}
+    },
+    {
+        "label": "check_password_hash",
+        "importPath": "werkzeug.security",
+        "description": "werkzeug.security",
+        "isExtraImport": true,
+        "detail": "werkzeug.security",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "MongoClient",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "ASCENDING",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "DESCENDING",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "MongoClient",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "ASCENDING",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "DESCENDING",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "TEXT",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "DuplicateKeyError",
+        "importPath": "pymongo.errors",
+        "description": "pymongo.errors",
+        "isExtraImport": true,
+        "detail": "pymongo.errors",
+        "documentation": {}
+    },
+    {
+        "label": "OperationFailure",
+        "importPath": "pymongo.errors",
+        "description": "pymongo.errors",
+        "isExtraImport": true,
+        "detail": "pymongo.errors",
+        "documentation": {}
+    },
+    {
+        "label": "DuplicateKeyError",
+        "importPath": "pymongo.errors",
+        "description": "pymongo.errors",
+        "isExtraImport": true,
+        "detail": "pymongo.errors",
+        "documentation": {}
+    },
+    {
+        "label": "ServerSelectionTimeoutError",
+        "importPath": "pymongo.errors",
+        "description": "pymongo.errors",
+        "isExtraImport": true,
+        "detail": "pymongo.errors",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "gridfs",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "gridfs",
+        "description": "gridfs",
+        "detail": "gridfs",
+        "documentation": {}
+    },
+    {
+        "label": "FaceAnalysis",
+        "importPath": "insightface.app",
+        "description": "insightface.app",
+        "isExtraImport": true,
+        "detail": "insightface.app",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "traceback",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "traceback",
+        "description": "traceback",
+        "detail": "traceback",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "paho.mqtt.client",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "paho.mqtt.client",
+        "description": "paho.mqtt.client",
+        "detail": "paho.mqtt.client",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "csv",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "csv",
+        "description": "csv",
+        "detail": "csv",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "zipfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "zipfile",
+        "description": "zipfile",
+        "detail": "zipfile",
+        "documentation": {}
+    },
+    {
+        "label": "cv2",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "cv2",
+        "description": "cv2",
+        "detail": "cv2",
+        "documentation": {}
+    },
+    {
+        "label": "hashlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "hashlib",
+        "description": "hashlib",
+        "detail": "hashlib",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "datetime",
+        "description": "datetime",
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "choose_driver",
+        "importPath": "relay_drivers",
+        "description": "relay_drivers",
+        "isExtraImport": true,
+        "detail": "relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "resolve_env_base",
+        "importPath": "relay_drivers",
+        "description": "relay_drivers",
+        "isExtraImport": true,
+        "detail": "relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "\tname",
+        "kind": 5,
+        "importPath": "backend.venv.insightface.thirdparty.face3d.mesh.cython.setup",
+        "description": "backend.venv.insightface.thirdparty.face3d.mesh.cython.setup",
+        "peekOfCode": "\tname = 'mesh_core_cython',\n    cmdclass={'build_ext': build_ext},\n    ext_modules=[Extension(\"mesh_core_cython\",\n                 sources=[\"mesh_core_cython.pyx\", \"mesh_core.cpp\"],\n                 language='c++',\n                 include_dirs=[numpy.get_include()])],\n)",
+        "detail": "backend.venv.insightface.thirdparty.face3d.mesh.cython.setup",
+        "documentation": {}
+    },
+    {
+        "label": "default_modules_for",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def default_modules_for(role: str):\n    r = (role or \"user\").lower()\n    if r == \"superadmin\":\n        return [\"turnstile\", \"frs\", \"control\", \"operator\", \"users\"]\n    if r == \"admin\":\n        return [\"turnstile\", \"frs\", \"operator\"]\n    if r == \"supervisor\":\n        return [\"operator\"]\n    return []  # plain users: none unless granted\ndef sanitize_modules(mods):",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "sanitize_modules",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def sanitize_modules(mods):\n    if not isinstance(mods, (list, tuple)):\n        return []\n    seen = set()\n    out = []\n    for m in mods:\n        m = (m or \"\").strip().lower()\n        if m == \"control-room\":\n            m = \"control\"\n        if m in MODULE_SLUGS and m not in seen:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "inject_globals",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def inject_globals():\n    def has_ep(name: str) -> bool:\n        try:\n            return any(rule.endpoint == name for rule in app.url_map.iter_rules())\n        except Exception:\n            return False\n    return dict(\n        PROTECTED_SUPERADMIN_LOWER=app.config.get(\n            \"PROTECTED_SUPERADMIN_LOWER\", PROTECTED_SUPERADMIN_LOWER\n        ),",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "ist_tz",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def ist_tz():\n    from datetime import timezone, timedelta\n    return timezone(timedelta(hours=5, minutes=30))\ndef now_ist_dt():\n    return datetime.datetime.now(ist_tz())\ndef now_ist_iso():\n    return now_ist_dt().isoformat(timespec=\"seconds\")\ndef ensure_aware_ist(dt: datetime.datetime) -> Optional[datetime.datetime]:\n    if dt is None:\n        return None",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "now_ist_dt",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def now_ist_dt():\n    return datetime.datetime.now(ist_tz())\ndef now_ist_iso():\n    return now_ist_dt().isoformat(timespec=\"seconds\")\ndef ensure_aware_ist(dt: datetime.datetime) -> Optional[datetime.datetime]:\n    if dt is None:\n        return None\n    return dt if dt.tzinfo is not None else dt.replace(tzinfo=ist_tz())\ndef parse_dt(s: Optional[str]) -> Optional[datetime.datetime]:\n    if not s:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "now_ist_iso",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def now_ist_iso():\n    return now_ist_dt().isoformat(timespec=\"seconds\")\ndef ensure_aware_ist(dt: datetime.datetime) -> Optional[datetime.datetime]:\n    if dt is None:\n        return None\n    return dt if dt.tzinfo is not None else dt.replace(tzinfo=ist_tz())\ndef parse_dt(s: Optional[str]) -> Optional[datetime.datetime]:\n    if not s:\n        return None\n    try:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "ensure_aware_ist",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def ensure_aware_ist(dt: datetime.datetime) -> Optional[datetime.datetime]:\n    if dt is None:\n        return None\n    return dt if dt.tzinfo is not None else dt.replace(tzinfo=ist_tz())\ndef parse_dt(s: Optional[str]) -> Optional[datetime.datetime]:\n    if not s:\n        return None\n    try:\n        if re.fullmatch(r\"\\d{4}-\\d{2}-\\d{2}\", s):\n            y, m, d = map(int, s.split(\"-\"))",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "parse_dt",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def parse_dt(s: Optional[str]) -> Optional[datetime.datetime]:\n    if not s:\n        return None\n    try:\n        if re.fullmatch(r\"\\d{4}-\\d{2}-\\d{2}\", s):\n            y, m, d = map(int, s.split(\"-\"))\n            return datetime.datetime(y, m, d, 0, 0, 0, tzinfo=ist_tz())\n        dt = datetime.datetime.fromisoformat(s)\n        return ensure_aware_ist(dt)\n    except Exception:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "seed_super_admin",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def seed_super_admin():\n    u = users.find_one({\"username_lower\": PROTECTED_SUPERADMIN_LOWER})\n    if u:\n        if not u.get(\"modules\"):\n            users.update_one(\n                {\"_id\": u[\"_id\"]},\n                {\"$set\": {\"modules\": default_modules_for(\"superadmin\")}},\n            )\n        return\n    users.insert_one(",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "require_login",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def require_login(fn):\n    from functools import wraps\n    @wraps(fn)\n    def wrapper(*args, **kwargs):\n        if not session.get(\"logged_in\"):\n            return redirect(url_for(\"options_page\"))\n        return fn(*args, **kwargs)\n    return wrapper\ndef require_primary_superadmin(fn):\n    from functools import wraps",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "require_primary_superadmin",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def require_primary_superadmin(fn):\n    from functools import wraps\n    @wraps(fn)\n    def wrapper(*args, **kwargs):\n        if not session.get(\"logged_in\"):\n            return redirect(url_for(\"options_page\"))\n        if session.get(\"username\", \"\").lower() != PROTECTED_SUPERADMIN_LOWER:\n            return abort(403)\n        return fn(*args, **kwargs)\n    return wrapper",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "is_user_expired",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def is_user_expired(u: dict) -> bool:\n    if not u:\n        return True\n    if u.get(\"role\") == \"superadmin\":\n        return False\n    if not u.get(\"active\", True):\n        return True\n    if u.get(\"locked\", False):\n        return True\n    end = parse_dt(u.get(\"subscription_end\"))",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "healthz",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def healthz():\n    try:\n        client.admin.command(\"ping\")\n        return jsonify(ok=True, db=\"up\")\n    except Exception as e:\n        return jsonify(ok=False, error=str(e)), 500\n@app.get(\"/options\")\ndef options_page():\n    return render_template(\"options.html\", no_shell=True, title=\"Welcome\")\n@app.get(\"/\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "options_page",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def options_page():\n    return render_template(\"options.html\", no_shell=True, title=\"Welcome\")\n@app.get(\"/\")\ndef root_redirect():\n    return redirect(url_for(\"options_page\"))\ndef _has_endpoint(ep: str) -> bool:\n    try:\n        # iterate endpoints without raising if missing\n        return any(rule.endpoint == ep for rule in app.url_map.iter_rules())\n    except Exception:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "root_redirect",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def root_redirect():\n    return redirect(url_for(\"options_page\"))\ndef _has_endpoint(ep: str) -> bool:\n    try:\n        # iterate endpoints without raising if missing\n        return any(rule.endpoint == ep for rule in app.url_map.iter_rules())\n    except Exception:\n        return False\n@app.route(\"/login/<module>\", methods=[\"GET\", \"POST\"])\ndef login_module(module):",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "login_module",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def login_module(module):\n    module = (module or \"\").lower().strip()\n    if module not in MODULES:\n        module = \"control-room\"\n    if request.method == \"POST\":\n        user = request.form.get(\"username\", \"\").strip()\n        pw = request.form.get(\"password\", \"\")\n        u = users.find_one({\"username_lower\": user.lower()})\n        if (\n            (not u)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "logout",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def logout():\n    session.clear()\n    return redirect(url_for(\"options_page\"))\n# ───────────── Binary serving (GridFS) ─────────────\ndef _gridout_to_sendfile(gridout):\n    ctype = (\n        getattr(gridout, \"contentType\", None)\n        or getattr(gridout, \"content_type\", None)\n        or \"application/octet-stream\"\n    )",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "serve_img",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def serve_img(file_id):\n    try:\n        gridout = fs.get(ObjectId(file_id))\n    except Exception:\n        return \"Not Found\", 404\n    return _gridout_to_sendfile(gridout)\n@app.get(\"/turn_img/<file_id>\")\ndef serve_turn_img(file_id):\n    try:\n        gridout = turn_fs.get(ObjectId(file_id))",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "serve_turn_img",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def serve_turn_img(file_id):\n    try:\n        gridout = turn_fs.get(ObjectId(file_id))\n    except Exception:\n        return \"Not Found\", 404\n    return _gridout_to_sendfile(gridout)\n# ───────────── Users Admin (superuser only) ─────────────\ndef _user_to_row(u):\n    return {\n        \"_id\": str(u[\"_id\"]),",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "admin_users_page",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def admin_users_page():\n    return render_template(\"admin_users.html\", title=\"User Management\")\n@app.get(\"/api/users\")\n@require_login\n@require_primary_superadmin\ndef api_users_list():\n    q = {\"username_lower\": {\"$ne\": PROTECTED_SUPERADMIN_LOWER}}\n    active = request.args.get(\"active\")\n    role = request.args.get(\"role\")\n    text = request.args.get(\"q\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "api_users_list",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def api_users_list():\n    q = {\"username_lower\": {\"$ne\": PROTECTED_SUPERADMIN_LOWER}}\n    active = request.args.get(\"active\")\n    role = request.args.get(\"role\")\n    text = request.args.get(\"q\")\n    if active in (\"true\", \"false\"):\n        q[\"active\"] = active == \"true\"\n    if role:\n        q[\"role\"] = role\n    if text:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "api_users_create",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def api_users_create():\n    js = request.get_json(force=True, silent=True) or {}\n    username = (js.get(\"username\") or \"\").strip()\n    password = js.get(\"password\") or \"\"\n    role = (js.get(\"role\") or \"user\").strip().lower()\n    if not username or not password:\n        return jsonify({\"ok\": False, \"error\": \"Username and password required\"}), 400\n    if role not in ROLES or role == \"superadmin\":\n        role = \"user\"\n    modules = sanitize_modules(js.get(\"modules\")) or default_modules_for(role)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "api_users_update",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def api_users_update(uid):\n    try:\n        _id = ObjectId(uid)\n    except Exception:\n        return jsonify({\"ok\": False, \"error\": \"Bad id\"}), 400\n    u = users.find_one({\"_id\": _id})\n    if not u:\n        return jsonify({\"ok\": False, \"error\": \"User not found\"}), 404\n    if u.get(\"username_lower\") == PROTECTED_SUPERADMIN_LOWER:\n        return (",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "api_users_delete",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def api_users_delete(uid):\n    try:\n        _id = ObjectId(uid)\n    except Exception:\n        return jsonify({\"ok\": False, \"error\": \"Bad id\"}), 400\n    u = users.find_one({\"_id\": _id})\n    if not u:\n        return jsonify({\"ok\": False, \"error\": \"User not found\"}), 404\n    if u.get(\"username_lower\") == PROTECTED_SUPERADMIN_LOWER:\n        return (",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "MONGO_URI",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "MONGO_URI = os.getenv(\n    \"MONGO_URI\", \"mongodb://localhost:27017/?directConnection=true\"\n)\nMONGO_DB = os.getenv(\"MONGO_DB\", \"SailNextFRS\")\nTURN_DB = os.getenv(\"TURN_DB\", \"SailNextTurnstile\")\nFACE_THRESHOLD = float(os.getenv(\"FACE_THRESHOLD\", \"0.35\"))\nORT_PROVIDER = (os.getenv(\"ORT_PROVIDER\", \"cpu\") or \"cpu\").lower()\nFACE_MODEL = os.getenv(\"FACE_MODEL\", \"buffalo_l\")\nSECRET_KEY = os.getenv(\"SECRET_KEY\", \"change-this-in-prod\")\nLOG_TTL_DAYS = int(os.getenv(\"LOG_TTL_DAYS\", \"30\"))  # keep logs for 30 days",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "MONGO_DB",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "MONGO_DB = os.getenv(\"MONGO_DB\", \"SailNextFRS\")\nTURN_DB = os.getenv(\"TURN_DB\", \"SailNextTurnstile\")\nFACE_THRESHOLD = float(os.getenv(\"FACE_THRESHOLD\", \"0.35\"))\nORT_PROVIDER = (os.getenv(\"ORT_PROVIDER\", \"cpu\") or \"cpu\").lower()\nFACE_MODEL = os.getenv(\"FACE_MODEL\", \"buffalo_l\")\nSECRET_KEY = os.getenv(\"SECRET_KEY\", \"change-this-in-prod\")\nLOG_TTL_DAYS = int(os.getenv(\"LOG_TTL_DAYS\", \"30\"))  # keep logs for 30 days\n# runtime toggles\nDEBUG = str(os.getenv(\"FLASK_DEBUG\", \"1\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SECURE = str(os.getenv(\"COOKIE_SECURE\", \"0\")).lower() in (\"1\", \"true\", \"yes\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "TURN_DB",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "TURN_DB = os.getenv(\"TURN_DB\", \"SailNextTurnstile\")\nFACE_THRESHOLD = float(os.getenv(\"FACE_THRESHOLD\", \"0.35\"))\nORT_PROVIDER = (os.getenv(\"ORT_PROVIDER\", \"cpu\") or \"cpu\").lower()\nFACE_MODEL = os.getenv(\"FACE_MODEL\", \"buffalo_l\")\nSECRET_KEY = os.getenv(\"SECRET_KEY\", \"change-this-in-prod\")\nLOG_TTL_DAYS = int(os.getenv(\"LOG_TTL_DAYS\", \"30\"))  # keep logs for 30 days\n# runtime toggles\nDEBUG = str(os.getenv(\"FLASK_DEBUG\", \"1\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SECURE = str(os.getenv(\"COOKIE_SECURE\", \"0\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SAMESITE = os.getenv(\"COOKIE_SAMESITE\", \"Lax\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "FACE_THRESHOLD",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "FACE_THRESHOLD = float(os.getenv(\"FACE_THRESHOLD\", \"0.35\"))\nORT_PROVIDER = (os.getenv(\"ORT_PROVIDER\", \"cpu\") or \"cpu\").lower()\nFACE_MODEL = os.getenv(\"FACE_MODEL\", \"buffalo_l\")\nSECRET_KEY = os.getenv(\"SECRET_KEY\", \"change-this-in-prod\")\nLOG_TTL_DAYS = int(os.getenv(\"LOG_TTL_DAYS\", \"30\"))  # keep logs for 30 days\n# runtime toggles\nDEBUG = str(os.getenv(\"FLASK_DEBUG\", \"1\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SECURE = str(os.getenv(\"COOKIE_SECURE\", \"0\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SAMESITE = os.getenv(\"COOKIE_SAMESITE\", \"Lax\")\nPROTECTED_SUPERADMIN_USERNAME = os.getenv(\"SUPERADMIN_USERNAME\", \"Adyapragnya\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "ORT_PROVIDER",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "ORT_PROVIDER = (os.getenv(\"ORT_PROVIDER\", \"cpu\") or \"cpu\").lower()\nFACE_MODEL = os.getenv(\"FACE_MODEL\", \"buffalo_l\")\nSECRET_KEY = os.getenv(\"SECRET_KEY\", \"change-this-in-prod\")\nLOG_TTL_DAYS = int(os.getenv(\"LOG_TTL_DAYS\", \"30\"))  # keep logs for 30 days\n# runtime toggles\nDEBUG = str(os.getenv(\"FLASK_DEBUG\", \"1\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SECURE = str(os.getenv(\"COOKIE_SECURE\", \"0\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SAMESITE = os.getenv(\"COOKIE_SAMESITE\", \"Lax\")\nPROTECTED_SUPERADMIN_USERNAME = os.getenv(\"SUPERADMIN_USERNAME\", \"Adyapragnya\")\nPROTECTED_SUPERADMIN_LOWER = PROTECTED_SUPERADMIN_USERNAME.lower()",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "FACE_MODEL",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "FACE_MODEL = os.getenv(\"FACE_MODEL\", \"buffalo_l\")\nSECRET_KEY = os.getenv(\"SECRET_KEY\", \"change-this-in-prod\")\nLOG_TTL_DAYS = int(os.getenv(\"LOG_TTL_DAYS\", \"30\"))  # keep logs for 30 days\n# runtime toggles\nDEBUG = str(os.getenv(\"FLASK_DEBUG\", \"1\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SECURE = str(os.getenv(\"COOKIE_SECURE\", \"0\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SAMESITE = os.getenv(\"COOKIE_SAMESITE\", \"Lax\")\nPROTECTED_SUPERADMIN_USERNAME = os.getenv(\"SUPERADMIN_USERNAME\", \"Adyapragnya\")\nPROTECTED_SUPERADMIN_LOWER = PROTECTED_SUPERADMIN_USERNAME.lower()\nSUPERADMIN_PASSWORD = os.getenv(\"SUPERADMIN_PASSWORD\", \"Aditya@2608\")  # dev fallback",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "SECRET_KEY = os.getenv(\"SECRET_KEY\", \"change-this-in-prod\")\nLOG_TTL_DAYS = int(os.getenv(\"LOG_TTL_DAYS\", \"30\"))  # keep logs for 30 days\n# runtime toggles\nDEBUG = str(os.getenv(\"FLASK_DEBUG\", \"1\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SECURE = str(os.getenv(\"COOKIE_SECURE\", \"0\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SAMESITE = os.getenv(\"COOKIE_SAMESITE\", \"Lax\")\nPROTECTED_SUPERADMIN_USERNAME = os.getenv(\"SUPERADMIN_USERNAME\", \"Adyapragnya\")\nPROTECTED_SUPERADMIN_LOWER = PROTECTED_SUPERADMIN_USERNAME.lower()\nSUPERADMIN_PASSWORD = os.getenv(\"SUPERADMIN_PASSWORD\", \"Aditya@2608\")  # dev fallback\n# Role & module policy",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "LOG_TTL_DAYS",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "LOG_TTL_DAYS = int(os.getenv(\"LOG_TTL_DAYS\", \"30\"))  # keep logs for 30 days\n# runtime toggles\nDEBUG = str(os.getenv(\"FLASK_DEBUG\", \"1\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SECURE = str(os.getenv(\"COOKIE_SECURE\", \"0\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SAMESITE = os.getenv(\"COOKIE_SAMESITE\", \"Lax\")\nPROTECTED_SUPERADMIN_USERNAME = os.getenv(\"SUPERADMIN_USERNAME\", \"Adyapragnya\")\nPROTECTED_SUPERADMIN_LOWER = PROTECTED_SUPERADMIN_USERNAME.lower()\nSUPERADMIN_PASSWORD = os.getenv(\"SUPERADMIN_PASSWORD\", \"Aditya@2608\")  # dev fallback\n# Role & module policy\nROLES = (\"user\", \"supervisor\", \"admin\", \"superadmin\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "DEBUG",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "DEBUG = str(os.getenv(\"FLASK_DEBUG\", \"1\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SECURE = str(os.getenv(\"COOKIE_SECURE\", \"0\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SAMESITE = os.getenv(\"COOKIE_SAMESITE\", \"Lax\")\nPROTECTED_SUPERADMIN_USERNAME = os.getenv(\"SUPERADMIN_USERNAME\", \"Adyapragnya\")\nPROTECTED_SUPERADMIN_LOWER = PROTECTED_SUPERADMIN_USERNAME.lower()\nSUPERADMIN_PASSWORD = os.getenv(\"SUPERADMIN_PASSWORD\", \"Aditya@2608\")  # dev fallback\n# Role & module policy\nROLES = (\"user\", \"supervisor\", \"admin\", \"superadmin\")\nMODULE_SLUGS = [\n    \"turnstile\",",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "COOKIE_SECURE",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "COOKIE_SECURE = str(os.getenv(\"COOKIE_SECURE\", \"0\")).lower() in (\"1\", \"true\", \"yes\")\nCOOKIE_SAMESITE = os.getenv(\"COOKIE_SAMESITE\", \"Lax\")\nPROTECTED_SUPERADMIN_USERNAME = os.getenv(\"SUPERADMIN_USERNAME\", \"Adyapragnya\")\nPROTECTED_SUPERADMIN_LOWER = PROTECTED_SUPERADMIN_USERNAME.lower()\nSUPERADMIN_PASSWORD = os.getenv(\"SUPERADMIN_PASSWORD\", \"Aditya@2608\")  # dev fallback\n# Role & module policy\nROLES = (\"user\", \"supervisor\", \"admin\", \"superadmin\")\nMODULE_SLUGS = [\n    \"turnstile\",\n    \"frs\",",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "COOKIE_SAMESITE",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "COOKIE_SAMESITE = os.getenv(\"COOKIE_SAMESITE\", \"Lax\")\nPROTECTED_SUPERADMIN_USERNAME = os.getenv(\"SUPERADMIN_USERNAME\", \"Adyapragnya\")\nPROTECTED_SUPERADMIN_LOWER = PROTECTED_SUPERADMIN_USERNAME.lower()\nSUPERADMIN_PASSWORD = os.getenv(\"SUPERADMIN_PASSWORD\", \"Aditya@2608\")  # dev fallback\n# Role & module policy\nROLES = (\"user\", \"supervisor\", \"admin\", \"superadmin\")\nMODULE_SLUGS = [\n    \"turnstile\",\n    \"frs\",\n    \"control\",",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "PROTECTED_SUPERADMIN_USERNAME",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "PROTECTED_SUPERADMIN_USERNAME = os.getenv(\"SUPERADMIN_USERNAME\", \"Adyapragnya\")\nPROTECTED_SUPERADMIN_LOWER = PROTECTED_SUPERADMIN_USERNAME.lower()\nSUPERADMIN_PASSWORD = os.getenv(\"SUPERADMIN_PASSWORD\", \"Aditya@2608\")  # dev fallback\n# Role & module policy\nROLES = (\"user\", \"supervisor\", \"admin\", \"superadmin\")\nMODULE_SLUGS = [\n    \"turnstile\",\n    \"frs\",\n    \"control\",\n    \"operator\",",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "PROTECTED_SUPERADMIN_LOWER",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "PROTECTED_SUPERADMIN_LOWER = PROTECTED_SUPERADMIN_USERNAME.lower()\nSUPERADMIN_PASSWORD = os.getenv(\"SUPERADMIN_PASSWORD\", \"Aditya@2608\")  # dev fallback\n# Role & module policy\nROLES = (\"user\", \"supervisor\", \"admin\", \"superadmin\")\nMODULE_SLUGS = [\n    \"turnstile\",\n    \"frs\",\n    \"control\",\n    \"operator\",\n    \"users\",",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "SUPERADMIN_PASSWORD",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "SUPERADMIN_PASSWORD = os.getenv(\"SUPERADMIN_PASSWORD\", \"Aditya@2608\")  # dev fallback\n# Role & module policy\nROLES = (\"user\", \"supervisor\", \"admin\", \"superadmin\")\nMODULE_SLUGS = [\n    \"turnstile\",\n    \"frs\",\n    \"control\",\n    \"operator\",\n    \"users\",\n]  # 'users' = user mgmt",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "ROLES",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "ROLES = (\"user\", \"supervisor\", \"admin\", \"superadmin\")\nMODULE_SLUGS = [\n    \"turnstile\",\n    \"frs\",\n    \"control\",\n    \"operator\",\n    \"users\",\n]  # 'users' = user mgmt\ndef default_modules_for(role: str):\n    r = (role or \"user\").lower()",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "MODULE_SLUGS",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "MODULE_SLUGS = [\n    \"turnstile\",\n    \"frs\",\n    \"control\",\n    \"operator\",\n    \"users\",\n]  # 'users' = user mgmt\ndef default_modules_for(role: str):\n    r = (role or \"user\").lower()\n    if r == \"superadmin\":",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "app = Flask(__name__, static_folder=\"static\", template_folder=\"templates\")\napp.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=1)\napp.config.update(\n    SECRET_KEY=SECRET_KEY or os.urandom(32),\n    SESSION_COOKIE_SECURE=COOKIE_SECURE,\n    SESSION_COOKIE_HTTPONLY=True,\n    SESSION_COOKIE_SAMESITE=COOKIE_SAMESITE,\n    PROTECTED_SUPERADMIN_LOWER=PROTECTED_SUPERADMIN_LOWER,\n)\nCORS(",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "app.wsgi_app",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=1)\napp.config.update(\n    SECRET_KEY=SECRET_KEY or os.urandom(32),\n    SESSION_COOKIE_SECURE=COOKIE_SECURE,\n    SESSION_COOKIE_HTTPONLY=True,\n    SESSION_COOKIE_SAMESITE=COOKIE_SAMESITE,\n    PROTECTED_SUPERADMIN_LOWER=PROTECTED_SUPERADMIN_LOWER,\n)\nCORS(\n    app,",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "client",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "client = MongoClient(MONGO_URI)\ndb = client[MONGO_DB]\nfs = gridfs.GridFS(db)\nturn_db = client[TURN_DB]\nturn_fs = gridfs.GridFS(turn_db)\n# Collections (primary)\npeople = db[\"people\"]\nverifications = db[\"verifications\"]\narchives = db[\"archives\"]\nusers = db[\"users\"]",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "db = client[MONGO_DB]\nfs = gridfs.GridFS(db)\nturn_db = client[TURN_DB]\nturn_fs = gridfs.GridFS(turn_db)\n# Collections (primary)\npeople = db[\"people\"]\nverifications = db[\"verifications\"]\narchives = db[\"archives\"]\nusers = db[\"users\"]\n# Indexes (primary)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "fs",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "fs = gridfs.GridFS(db)\nturn_db = client[TURN_DB]\nturn_fs = gridfs.GridFS(turn_db)\n# Collections (primary)\npeople = db[\"people\"]\nverifications = db[\"verifications\"]\narchives = db[\"archives\"]\nusers = db[\"users\"]\n# Indexes (primary)\npeople.create_index([(\"email\", ASCENDING)], unique=False)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "turn_db",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "turn_db = client[TURN_DB]\nturn_fs = gridfs.GridFS(turn_db)\n# Collections (primary)\npeople = db[\"people\"]\nverifications = db[\"verifications\"]\narchives = db[\"archives\"]\nusers = db[\"users\"]\n# Indexes (primary)\npeople.create_index([(\"email\", ASCENDING)], unique=False)\npeople.create_index([(\"name\", ASCENDING)], unique=False)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "turn_fs",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "turn_fs = gridfs.GridFS(turn_db)\n# Collections (primary)\npeople = db[\"people\"]\nverifications = db[\"verifications\"]\narchives = db[\"archives\"]\nusers = db[\"users\"]\n# Indexes (primary)\npeople.create_index([(\"email\", ASCENDING)], unique=False)\npeople.create_index([(\"name\", ASCENDING)], unique=False)\npeople.create_index([(\"contact\", ASCENDING)], unique=False)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "people",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "people = db[\"people\"]\nverifications = db[\"verifications\"]\narchives = db[\"archives\"]\nusers = db[\"users\"]\n# Indexes (primary)\npeople.create_index([(\"email\", ASCENDING)], unique=False)\npeople.create_index([(\"name\", ASCENDING)], unique=False)\npeople.create_index([(\"contact\", ASCENDING)], unique=False)\npeople.create_index([(\"qr_code\", ASCENDING)], unique=True, sparse=True)\nusers.create_index([(\"username_lower\", ASCENDING)], unique=True)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "verifications",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "verifications = db[\"verifications\"]\narchives = db[\"archives\"]\nusers = db[\"users\"]\n# Indexes (primary)\npeople.create_index([(\"email\", ASCENDING)], unique=False)\npeople.create_index([(\"name\", ASCENDING)], unique=False)\npeople.create_index([(\"contact\", ASCENDING)], unique=False)\npeople.create_index([(\"qr_code\", ASCENDING)], unique=True, sparse=True)\nusers.create_index([(\"username_lower\", ASCENDING)], unique=True)\nusers.create_index([(\"role\", ASCENDING)], unique=False)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "archives",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "archives = db[\"archives\"]\nusers = db[\"users\"]\n# Indexes (primary)\npeople.create_index([(\"email\", ASCENDING)], unique=False)\npeople.create_index([(\"name\", ASCENDING)], unique=False)\npeople.create_index([(\"contact\", ASCENDING)], unique=False)\npeople.create_index([(\"qr_code\", ASCENDING)], unique=True, sparse=True)\nusers.create_index([(\"username_lower\", ASCENDING)], unique=True)\nusers.create_index([(\"role\", ASCENDING)], unique=False)\nusers.create_index([(\"active\", ASCENDING)], unique=False)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "users",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "users = db[\"users\"]\n# Indexes (primary)\npeople.create_index([(\"email\", ASCENDING)], unique=False)\npeople.create_index([(\"name\", ASCENDING)], unique=False)\npeople.create_index([(\"contact\", ASCENDING)], unique=False)\npeople.create_index([(\"qr_code\", ASCENDING)], unique=True, sparse=True)\nusers.create_index([(\"username_lower\", ASCENDING)], unique=True)\nusers.create_index([(\"role\", ASCENDING)], unique=False)\nusers.create_index([(\"active\", ASCENDING)], unique=False)\n# Collections (turnstile)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "t_turnstiles",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "t_turnstiles = turn_db[\"turnstiles\"]\nt_assign = turn_db[\"assignments\"]\nt_logs = turn_db[\"logs\"]\nt_live_sessions = turn_db[\"live_sessions\"]\nt_counts = turn_db[\"counts\"]\n# Presence tracking\nt_presence = turn_db[\"t_presence\"]\nt_passages = turn_db[\"t_passages\"]\n# Indexes (turnstile)\nt_turnstiles.create_index([(\"name\", ASCENDING)], unique=True)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "t_assign",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "t_assign = turn_db[\"assignments\"]\nt_logs = turn_db[\"logs\"]\nt_live_sessions = turn_db[\"live_sessions\"]\nt_counts = turn_db[\"counts\"]\n# Presence tracking\nt_presence = turn_db[\"t_presence\"]\nt_passages = turn_db[\"t_passages\"]\n# Indexes (turnstile)\nt_turnstiles.create_index([(\"name\", ASCENDING)], unique=True)\nt_turnstiles.create_index([(\"slug\", ASCENDING)], unique=True)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "t_logs",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "t_logs = turn_db[\"logs\"]\nt_live_sessions = turn_db[\"live_sessions\"]\nt_counts = turn_db[\"counts\"]\n# Presence tracking\nt_presence = turn_db[\"t_presence\"]\nt_passages = turn_db[\"t_passages\"]\n# Indexes (turnstile)\nt_turnstiles.create_index([(\"name\", ASCENDING)], unique=True)\nt_turnstiles.create_index([(\"slug\", ASCENDING)], unique=True)\nt_assign.create_index([(\"person_id\", ASCENDING)], unique=True)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "t_live_sessions",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "t_live_sessions = turn_db[\"live_sessions\"]\nt_counts = turn_db[\"counts\"]\n# Presence tracking\nt_presence = turn_db[\"t_presence\"]\nt_passages = turn_db[\"t_passages\"]\n# Indexes (turnstile)\nt_turnstiles.create_index([(\"name\", ASCENDING)], unique=True)\nt_turnstiles.create_index([(\"slug\", ASCENDING)], unique=True)\nt_assign.create_index([(\"person_id\", ASCENDING)], unique=True)\nt_logs.create_index([(\"timestamp\", DESCENDING)], unique=False)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "t_counts",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "t_counts = turn_db[\"counts\"]\n# Presence tracking\nt_presence = turn_db[\"t_presence\"]\nt_passages = turn_db[\"t_passages\"]\n# Indexes (turnstile)\nt_turnstiles.create_index([(\"name\", ASCENDING)], unique=True)\nt_turnstiles.create_index([(\"slug\", ASCENDING)], unique=True)\nt_assign.create_index([(\"person_id\", ASCENDING)], unique=True)\nt_logs.create_index([(\"timestamp\", DESCENDING)], unique=False)\nt_logs.create_index([(\"ts_utc\", DESCENDING)])",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "t_presence",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "t_presence = turn_db[\"t_presence\"]\nt_passages = turn_db[\"t_passages\"]\n# Indexes (turnstile)\nt_turnstiles.create_index([(\"name\", ASCENDING)], unique=True)\nt_turnstiles.create_index([(\"slug\", ASCENDING)], unique=True)\nt_assign.create_index([(\"person_id\", ASCENDING)], unique=True)\nt_logs.create_index([(\"timestamp\", DESCENDING)], unique=False)\nt_logs.create_index([(\"ts_utc\", DESCENDING)])\nt_logs.create_index([(\"date_ist\", DESCENDING), (\"device_id\", ASCENDING)])\nt_logs.create_index([(\"verified\", ASCENDING), (\"mode\", ASCENDING)])",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "t_passages",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "t_passages = turn_db[\"t_passages\"]\n# Indexes (turnstile)\nt_turnstiles.create_index([(\"name\", ASCENDING)], unique=True)\nt_turnstiles.create_index([(\"slug\", ASCENDING)], unique=True)\nt_assign.create_index([(\"person_id\", ASCENDING)], unique=True)\nt_logs.create_index([(\"timestamp\", DESCENDING)], unique=False)\nt_logs.create_index([(\"ts_utc\", DESCENDING)])\nt_logs.create_index([(\"date_ist\", DESCENDING), (\"device_id\", ASCENDING)])\nt_logs.create_index([(\"verified\", ASCENDING), (\"mode\", ASCENDING)])\nt_live_sessions.create_index(",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "face_app",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "face_app = _init_face_model()\n# ───────────── Auth helpers ─────────────\ndef seed_super_admin():\n    u = users.find_one({\"username_lower\": PROTECTED_SUPERADMIN_LOWER})\n    if u:\n        if not u.get(\"modules\"):\n            users.update_one(\n                {\"_id\": u[\"_id\"]},\n                {\"$set\": {\"modules\": default_modules_for(\"superadmin\")}},\n            )",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "MODULES",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "MODULES = {\n    \"turnstile\": {\"title\": \"TURNSTILE\", \"hero\": \"assets/turnstile.png\"},\n    \"frs\": {\"title\": \"F.R.S\", \"hero\": \"assets/frs.png\"},\n    \"control-room\": {\"title\": \"CONTROL ROOM\", \"hero\": \"assets/control.png\"},\n    \"operator\": {\"title\": \"OPERATOR\", \"hero\": \"assets/supadmin.png\"},\n}\n@app.get(\"/healthz\")\ndef healthz():\n    try:\n        client.admin.command(\"ping\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "HAS_TURN",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "HAS_TURN = _register_blueprint(\"turnstile\", \"turn_bp\", \"turn\")\nHAS_CTRL = _register_blueprint(\"control\", \"ctrl_bp\", \"ctrl\")\nHAS_OPER = _register_blueprint(\"operator_dash\", \"operator_bp\", \"operator\")\nHAS_FRS  = _register_blueprint(\"frs\", \"frs_bp\", \"frs\")\nHAS_LIVE = _register_blueprint(\"live_api\", \"bp\", \"live\")  # ← live analytics/API\n# ───────────── Main ─────────────\nif __name__ == \"__main__\":\n    app.run(\n        host=os.getenv(\"HOST\", \"0.0.0.0\"),\n        port=int(os.getenv(\"PORT\", \"8000\")),",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "HAS_CTRL",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "HAS_CTRL = _register_blueprint(\"control\", \"ctrl_bp\", \"ctrl\")\nHAS_OPER = _register_blueprint(\"operator_dash\", \"operator_bp\", \"operator\")\nHAS_FRS  = _register_blueprint(\"frs\", \"frs_bp\", \"frs\")\nHAS_LIVE = _register_blueprint(\"live_api\", \"bp\", \"live\")  # ← live analytics/API\n# ───────────── Main ─────────────\nif __name__ == \"__main__\":\n    app.run(\n        host=os.getenv(\"HOST\", \"0.0.0.0\"),\n        port=int(os.getenv(\"PORT\", \"8000\")),\n        debug=DEBUG,",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "HAS_OPER",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "HAS_OPER = _register_blueprint(\"operator_dash\", \"operator_bp\", \"operator\")\nHAS_FRS  = _register_blueprint(\"frs\", \"frs_bp\", \"frs\")\nHAS_LIVE = _register_blueprint(\"live_api\", \"bp\", \"live\")  # ← live analytics/API\n# ───────────── Main ─────────────\nif __name__ == \"__main__\":\n    app.run(\n        host=os.getenv(\"HOST\", \"0.0.0.0\"),\n        port=int(os.getenv(\"PORT\", \"8000\")),\n        debug=DEBUG,\n    )",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "HAS_LIVE",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "HAS_LIVE = _register_blueprint(\"live_api\", \"bp\", \"live\")  # ← live analytics/API\n# ───────────── Main ─────────────\nif __name__ == \"__main__\":\n    app.run(\n        host=os.getenv(\"HOST\", \"0.0.0.0\"),\n        port=int(os.getenv(\"PORT\", \"8000\")),\n        debug=DEBUG,\n    )",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "admin_root",
+        "kind": 2,
+        "importPath": "backend.control",
+        "description": "backend.control",
+        "peekOfCode": "def admin_root():\n    # convenience redirect\n    return redirect(url_for(\"ctrl.super_dashboard\"))\n@ctrl_bp.get(\"/admin/dashboard\")\n@_require_super\ndef super_dashboard():\n    # Renders templates/dashboard.html which uses admin_tabs.js.\n    # Data comes from live_api.py endpoints (e.g., /api/analytics/today).\n    return render_template(\"dashboard.html\", title=\"Analytics Dashboard\")",
+        "detail": "backend.control",
+        "documentation": {}
+    },
+    {
+        "label": "super_dashboard",
+        "kind": 2,
+        "importPath": "backend.control",
+        "description": "backend.control",
+        "peekOfCode": "def super_dashboard():\n    # Renders templates/dashboard.html which uses admin_tabs.js.\n    # Data comes from live_api.py endpoints (e.g., /api/analytics/today).\n    return render_template(\"dashboard.html\", title=\"Analytics Dashboard\")",
+        "detail": "backend.control",
+        "documentation": {}
+    },
+    {
+        "label": "ctrl_bp",
+        "kind": 5,
+        "importPath": "backend.control",
+        "description": "backend.control",
+        "peekOfCode": "ctrl_bp = Blueprint(\"ctrl\", __name__)\ndef _require_super(fn):\n    \"\"\"Gate routes to the primary superadmin account.\"\"\"\n    from functools import wraps\n    @wraps(fn)\n    def wrap(*args, **kwargs):\n        if not session.get(\"logged_in\"):\n            return redirect(url_for(\"options_page\"))\n        if session.get(\"username\", \"\").lower() != current_app.config.get(\n            \"PROTECTED_SUPERADMIN_LOWER\", \"\"",
+        "detail": "backend.control",
+        "documentation": {}
+    },
+    {
+        "label": "ensure_gridfs_indexes",
+        "kind": 2,
+        "importPath": "backend.cron",
+        "description": "backend.cron",
+        "peekOfCode": "def ensure_gridfs_indexes(db, prefix: str = \"fs\"):\n    files = db[f\"{prefix}.files\"]\n    chunks = db[f\"{prefix}.chunks\"]\n    # Recommended by GridFS spec:\n    _ensure_index(\n        chunks,\n        [(\"files_id\", ASCENDING), (\"n\", ASCENDING)],\n        name=f\"{prefix}_chunks_filesid_n\",\n        unique=True,\n    )",
+        "detail": "backend.cron",
+        "documentation": {}
+    },
+    {
+        "label": "ensure_sailnextfrs_indexes",
+        "kind": 2,
+        "importPath": "backend.cron",
+        "description": "backend.cron",
+        "peekOfCode": "def ensure_sailnextfrs_indexes(db):\n    # gallery — people registry (some projects use both 'gallery' and 'people')\n    gallery = db[\"gallery\"]\n    _ensure_index(\n        gallery,\n        [(\"person_id\", ASCENDING)],\n        unique=True,\n        sparse=True,\n        name=\"gal_uniq_person_id\",\n    )",
+        "detail": "backend.cron",
+        "documentation": {}
+    },
+    {
+        "label": "ensure_sailnextturnstile_indexes",
+        "kind": 2,
+        "importPath": "backend.cron",
+        "description": "backend.cron",
+        "peekOfCode": "def ensure_sailnextturnstile_indexes(db):\n    # gate_sessions — your canonical entry/exit log\n    gate = db[\"gate_sessions\"]\n    _ensure_index(\n        gate,\n        [(\"event_id\", ASCENDING), (\"created_at\", DESCENDING)],\n        name=\"gate_event_created\",\n    )\n    _ensure_index(\n        gate,",
+        "detail": "backend.cron",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "backend.cron",
+        "description": "backend.cron",
+        "peekOfCode": "def main():\n    env_path = None\n    if len(sys.argv) >= 3 and sys.argv[1] in (\"--env\", \"-e\"):\n        env_path = sys.argv[2]\n    loaded_from = _load_env(env_path)\n    client, mongo_db_name, turn_db_name = _connect_client()\n    db_frs = client[mongo_db_name]  # e.g., sailnextFRS\n    db_turn = client[turn_db_name]  # e.g., sailnextTurnstile\n    ensure_sailnextfrs_indexes(db_frs)\n    ensure_sailnextturnstile_indexes(db_turn)",
+        "detail": "backend.cron",
+        "documentation": {}
+    },
+    {
+        "label": "on_message",
+        "kind": 2,
+        "importPath": "backend.edge_agent",
+        "description": "backend.edge_agent",
+        "peekOfCode": "def on_message(client, userdata, msg):\n    try:\n        js = json.loads(msg.payload.decode(\"utf-8\",\"ignore\"))\n        base = (js.get(\"base_url\") or \"\").rstrip(\"/\")\n        pin  = int(js.get(\"pin\", 0))\n        sec  = float(js.get(\"period\", 1))\n        active_low = bool(js.get(\"active_low\", False))\n        # Call local relay HTTP (the agent is inside the LAN, so 192.168.* is reachable)\n        # POST, then PUT, then GET variants\n        paths = [\"/relay/Toggle\",\"/relay/toggle\",\"/toggle\"]",
+        "detail": "backend.edge_agent",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "backend.edge_agent",
+        "description": "backend.edge_agent",
+        "peekOfCode": "def main():\n    cli.on_message = on_message\n    cli.connect(host, port, keepalive=20)\n    topic = f\"{MQTT_PREFIX}/pulse\"\n    cli.subscribe(topic, qos=1)\n    PRINT(\"listening on\", topic, \"via\", host, port)\n    cli.loop_forever()\nif __name__ == \"__main__\":\n    main()",
+        "detail": "backend.edge_agent",
+        "documentation": {}
+    },
+    {
+        "label": "MQTT_PREFIX",
+        "kind": 5,
+        "importPath": "backend.edge_agent",
+        "description": "backend.edge_agent",
+        "peekOfCode": "MQTT_PREFIX = os.getenv(\"MQTT_PREFIX\", \"turnstiles\")\nHTTP_TIMEOUT = float(os.getenv(\"EA_HTTP_TIMEOUT\", \"4\"))\nPRINT = lambda *a,**k: print(\"[edge]\", *a, **k)\ndef _parse(url):\n    scheme = \"mqtt\"\n    u = url\n    if \"://\" in u:\n        scheme, u = u.split(\"://\", 1)\n    creds, hostport = (u.split(\"@\",1) if \"@\" in u else (\"\",u))\n    user, pwd = (creds.split(\":\",1) if \":\" in creds else (\"\",\"\"))",
+        "detail": "backend.edge_agent",
+        "documentation": {}
+    },
+    {
+        "label": "HTTP_TIMEOUT",
+        "kind": 5,
+        "importPath": "backend.edge_agent",
+        "description": "backend.edge_agent",
+        "peekOfCode": "HTTP_TIMEOUT = float(os.getenv(\"EA_HTTP_TIMEOUT\", \"4\"))\nPRINT = lambda *a,**k: print(\"[edge]\", *a, **k)\ndef _parse(url):\n    scheme = \"mqtt\"\n    u = url\n    if \"://\" in u:\n        scheme, u = u.split(\"://\", 1)\n    creds, hostport = (u.split(\"@\",1) if \"@\" in u else (\"\",u))\n    user, pwd = (creds.split(\":\",1) if \":\" in creds else (\"\",\"\"))\n    host, port = (hostport.split(\":\",1) if \":\" in hostport else (hostport,\"1883\"))",
+        "detail": "backend.edge_agent",
+        "documentation": {}
+    },
+    {
+        "label": "PRINT",
+        "kind": 5,
+        "importPath": "backend.edge_agent",
+        "description": "backend.edge_agent",
+        "peekOfCode": "PRINT = lambda *a,**k: print(\"[edge]\", *a, **k)\ndef _parse(url):\n    scheme = \"mqtt\"\n    u = url\n    if \"://\" in u:\n        scheme, u = u.split(\"://\", 1)\n    creds, hostport = (u.split(\"@\",1) if \"@\" in u else (\"\",u))\n    user, pwd = (creds.split(\":\",1) if \":\" in creds else (\"\",\"\"))\n    host, port = (hostport.split(\":\",1) if \":\" in hostport else (hostport,\"1883\"))\n    return scheme, user, pwd, host, int(port)",
+        "detail": "backend.edge_agent",
+        "documentation": {}
+    },
+    {
+        "label": "transport",
+        "kind": 5,
+        "importPath": "backend.edge_agent",
+        "description": "backend.edge_agent",
+        "peekOfCode": "transport = \"websockets\" if scheme in (\"ws\",\"wss\") else \"tcp\"\ncli = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2,\n                  client_id=f\"edge-{int(time.time())}\",\n                  transport=transport)\nif user:\n    cli.username_pw_set(user, pwd)\nif scheme in (\"mqtts\",\"wss\"):\n    try: cli.tls_set()\n    except Exception: pass\nscheme, user, pwd, host, port = _parse(MQTT_URL)",
+        "detail": "backend.edge_agent",
+        "documentation": {}
+    },
+    {
+        "label": "cli",
+        "kind": 5,
+        "importPath": "backend.edge_agent",
+        "description": "backend.edge_agent",
+        "peekOfCode": "cli = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2,\n                  client_id=f\"edge-{int(time.time())}\",\n                  transport=transport)\nif user:\n    cli.username_pw_set(user, pwd)\nif scheme in (\"mqtts\",\"wss\"):\n    try: cli.tls_set()\n    except Exception: pass\nscheme, user, pwd, host, port = _parse(MQTT_URL)\ntransport = \"websockets\" if scheme in (\"ws\",\"wss\") else \"tcp\"",
+        "detail": "backend.edge_agent",
+        "documentation": {}
+    },
+    {
+        "label": "transport",
+        "kind": 5,
+        "importPath": "backend.edge_agent",
+        "description": "backend.edge_agent",
+        "peekOfCode": "transport = \"websockets\" if scheme in (\"ws\",\"wss\") else \"tcp\"\ncli = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id=f\"edge-{int(time.time())}\", transport=transport)\nif user: cli.username_pw_set(user, pwd)\nif scheme in (\"mqtts\",\"wss\"):\n    try: cli.tls_set()\n    except Exception: pass\ndef on_message(client, userdata, msg):\n    try:\n        js = json.loads(msg.payload.decode(\"utf-8\",\"ignore\"))\n        base = (js.get(\"base_url\") or \"\").rstrip(\"/\")",
+        "detail": "backend.edge_agent",
+        "documentation": {}
+    },
+    {
+        "label": "cli",
+        "kind": 5,
+        "importPath": "backend.edge_agent",
+        "description": "backend.edge_agent",
+        "peekOfCode": "cli = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id=f\"edge-{int(time.time())}\", transport=transport)\nif user: cli.username_pw_set(user, pwd)\nif scheme in (\"mqtts\",\"wss\"):\n    try: cli.tls_set()\n    except Exception: pass\ndef on_message(client, userdata, msg):\n    try:\n        js = json.loads(msg.payload.decode(\"utf-8\",\"ignore\"))\n        base = (js.get(\"base_url\") or \"\").rstrip(\"/\")\n        pin  = int(js.get(\"pin\", 0))",
+        "detail": "backend.edge_agent",
+        "documentation": {}
+    },
+    {
+        "label": "reg",
+        "kind": 2,
+        "importPath": "backend.frs",
+        "description": "backend.frs",
+        "peekOfCode": "def reg():\n    # You already have templates/frs-reg.html + static/js/frs-reg.js\n    return render_template(\"frs-reg.html\", title=\"FRS Registry\")\n@frs_bp.get(\"/api/bulk/template\")\n@_require_login\ndef api_bulk_template():\n    # CSV template with required \"Name\" and optional QR column.\n    header = \"Name,Company Name,Purpose of Visit,Contact,QR,Address,Email\\n\"\n    sample = \"Jane Doe,Acme Ltd,Employee,9000000000,EMP123QR,Somewhere,jane@example.com\\n\"\n    data = (header + sample).encode(\"utf-8\")",
+        "detail": "backend.frs",
+        "documentation": {}
+    },
+    {
+        "label": "api_bulk_template",
+        "kind": 2,
+        "importPath": "backend.frs",
+        "description": "backend.frs",
+        "peekOfCode": "def api_bulk_template():\n    # CSV template with required \"Name\" and optional QR column.\n    header = \"Name,Company Name,Purpose of Visit,Contact,QR,Address,Email\\n\"\n    sample = \"Jane Doe,Acme Ltd,Employee,9000000000,EMP123QR,Somewhere,jane@example.com\\n\"\n    data = (header + sample).encode(\"utf-8\")\n    return send_file(\n        io.BytesIO(data),\n        as_attachment=True,\n        download_name=\"people_template.csv\",\n        mimetype=\"text/csv\",",
+        "detail": "backend.frs",
+        "documentation": {}
+    },
+    {
+        "label": "api_people",
+        "kind": 2,
+        "importPath": "backend.frs",
+        "description": "backend.frs",
+        "peekOfCode": "def api_people():\n    rows = []\n    for p in (\n        _c()[\"people\"]\n        .find(\n            {},\n            {\n                \"name\": 1,\n                \"company\": 1,\n                \"email\": 1,",
+        "detail": "backend.frs",
+        "documentation": {}
+    },
+    {
+        "label": "api_verify",
+        "kind": 2,
+        "importPath": "backend.frs",
+        "description": "backend.frs",
+        "peekOfCode": "def api_verify():\n    \"\"\"\n    Accepts images named left/right/front; computes per-angle embeddings;\n    returns per-angle similarities + fused score vs gallery.\n    \"\"\"\n    files = {\n        k: v\n        for k, v in request.files.items()\n        if k in (\"left\", \"right\", \"front\") and v and v.filename\n    }",
+        "detail": "backend.frs",
+        "documentation": {}
+    },
+    {
+        "label": "api_bulk_upload",
+        "kind": 2,
+        "importPath": "backend.frs",
+        "description": "backend.frs",
+        "peekOfCode": "def api_bulk_upload():\n    f = request.files.get(\"file\") or request.files.get(\"zip\") or None\n    if not f or not f.filename or not f.filename.lower().endswith(\".zip\"):\n        return jsonify({\"ok\": False, \"error\": \"Upload a .zip file\"}), 400\n    try:\n        zf = zipfile.ZipFile(f.stream)\n    except Exception:\n        return jsonify({\"ok\": False, \"error\": \"Bad ZIP file\"}), 400\n    # read rows\n    try:",
+        "detail": "backend.frs",
+        "documentation": {}
+    },
+    {
+        "label": "frs_bp",
+        "kind": 5,
+        "importPath": "backend.frs",
+        "description": "backend.frs",
+        "peekOfCode": "frs_bp = Blueprint(\"frs\", __name__)  # blueprint name MUST be \"frs\"\n# ───────────────── helpers ─────────────────\ndef _c() -> dict:\n    return current_app.config[\"COLLECTIONS\"]\ndef _fs():\n    return current_app.config[\"FS\"]\ndef _fa():\n    return current_app.config[\"FACE_APP\"]\ndef _threshold() -> float:\n    return float(current_app.config.get(\"FACE_THRESHOLD\", 0.35))",
+        "detail": "backend.frs",
+        "documentation": {}
+    },
+    {
+        "label": "_gallery",
+        "kind": 5,
+        "importPath": "backend.frs",
+        "description": "backend.frs",
+        "peekOfCode": "_gallery = {\"vecs\": None, \"meta\": None, \"ts\": 0}\ndef _load_gallery() -> Tuple[Optional[np.ndarray], Optional[List[Dict[str, Any]]]]:\n    vecs: List[np.ndarray] = []\n    meta: List[Dict[str, Any]] = []\n    people = _c()[\"people\"]\n    for doc in people.find(\n        {},\n        {\n            \"embedding\": 1,\n            \"name\": 1,",
+        "detail": "backend.frs",
+        "documentation": {}
+    },
+    {
+        "label": "_IMG_EXTS",
+        "kind": 5,
+        "importPath": "backend.frs",
+        "description": "backend.frs",
+        "peekOfCode": "_IMG_EXTS = (\".jpg\", \".jpeg\", \".png\", \".webp\", \".bmp\")\ndef _norm_token(s: str) -> str:\n    return re.sub(r\"[^a-z0-9]\", \"\", (s or \"\").lower())\ndef _build_image_index(namelist: List[str]) -> Dict[str, str]:\n    idx: Dict[str, str] = {}\n    for n in namelist:\n        base = os.path.basename(n)\n        low = base.lower()\n        if any(low.endswith(ext) for ext in _IMG_EXTS):\n            root, _ = os.path.splitext(low)",
+        "detail": "backend.frs",
+        "documentation": {}
+    },
+    {
+        "label": "tcol",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def tcol(name: str):\n    \"\"\"\n    Robust collection picker that works with either naming scheme:\n      logs / t_logs\n      counts / t_counts\n      turnstiles / t_turnstiles\n      presence / t_presence\n      groups\n      live_sessions\n    \"\"\"",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "mcol",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def mcol(name: str):\n    return _main_db()[name]\ndef oid(val: Any):\n    try:\n        return val if isinstance(val, ObjectId) else ObjectId(str(val))\n    except Exception:\n        return None\ndef sx(o: Any) -> Any:\n    \"\"\"Serialize ObjectId / datetime recursively to API-friendly forms.\"\"\"\n    if isinstance(o, ObjectId):",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "oid",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def oid(val: Any):\n    try:\n        return val if isinstance(val, ObjectId) else ObjectId(str(val))\n    except Exception:\n        return None\ndef sx(o: Any) -> Any:\n    \"\"\"Serialize ObjectId / datetime recursively to API-friendly forms.\"\"\"\n    if isinstance(o, ObjectId):\n        return str(o)\n    if isinstance(o, datetime):",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "sx",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def sx(o: Any) -> Any:\n    \"\"\"Serialize ObjectId / datetime recursively to API-friendly forms.\"\"\"\n    if isinstance(o, ObjectId):\n        return str(o)\n    if isinstance(o, datetime):\n        return o.astimezone(timezone.utc).isoformat().replace(\"+00:00\", \"Z\")\n    if isinstance(o, list):\n        return [sx(i) for i in o]\n    if isinstance(o, dict):\n        return {k: sx(v) for k, v in o.items()}",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "today_ist_str",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def today_ist_str() -> str:\n    return datetime.now(IST).date().isoformat()\ndef each_day_ist(f: str, t: str) -> List[str]:\n    d0 = datetime.fromisoformat(f).date()\n    d1 = datetime.fromisoformat(t).date()\n    if d1 < d0:\n        d0, d1 = d1, d0\n    out = []\n    cur = d0\n    while cur <= d1:",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "each_day_ist",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def each_day_ist(f: str, t: str) -> List[str]:\n    d0 = datetime.fromisoformat(f).date()\n    d1 = datetime.fromisoformat(t).date()\n    if d1 < d0:\n        d0, d1 = d1, d0\n    out = []\n    cur = d0\n    while cur <= d1:\n        out.append(cur.isoformat())\n        cur += timedelta(days=1)",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "turnstiles_public",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def turnstiles_public():\n    \"\"\"Public list for pickers/grouping.\"\"\"\n    out = []\n    try:\n        for d in tcol(\"devices\").find({}).sort([(\"name\", ASCENDING)]):\n            out.append(\n                {\n                    \"_id\": sx(d.get(\"_id\")),\n                    \"name\": d.get(\"name\") or d.get(\"title\") or \"Device\",\n                    \"slug\": d.get(\"slug\") or \"\",",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "groups_list",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def groups_list():\n    q: Dict[str, Any] = {}\n    typ = (request.args.get(\"type\") or \"\").strip()\n    if typ:\n        q[\"type\"] = typ\n    out = []\n    try:\n        for g in tcol(\"groups\").find(q).sort([(\"updated_at\", -1)]):\n            out.append(\n                {",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "groups_create",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def groups_create():\n    try:\n        js = request.get_json(force=True) or {}\n        name = (js.get(\"name\") or \"\").strip()\n        gtype = (js.get(\"type\") or \"\").strip() or \"turnstile\"\n        members = js.get(\"members\") or []\n        if not name or not isinstance(members, list) or not members:\n            return jsonify({\"ok\": False, \"error\": \"name and members[] required\"}), 400\n        doc = {\n            \"name\": name,",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "analytics_today",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def analytics_today():\n    try:\n        today = today_ist_str()\n        # Hourly series from logs (all sources)\n        labels, ent, exi = _hourly_from_logs(today, device_whitelist=None)\n        # Hourly QR-only series\n        qr_ent_hourly, qr_exi_hourly = _qr_hourly_from_logs(\n            today, device_whitelist=None\n        )\n        # Per-device + totals (from counts / logs)",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "operator_analytics_today_alias",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def operator_analytics_today_alias():\n    return analytics_today()\n@bp.get(\"/analytics/groups/today\")\ndef analytics_group_today():\n    gid = request.args.get(\"group_id\") or request.args.get(\"gid\")\n    try:\n        members = _group_device_ids(gid) or []\n        today = today_ist_str()\n        labels, ent, exi = _hourly_from_logs(today, device_whitelist=members)\n        qr_ent_hourly, qr_exi_hourly = _qr_hourly_from_logs(",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "analytics_group_today",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def analytics_group_today():\n    gid = request.args.get(\"group_id\") or request.args.get(\"gid\")\n    try:\n        members = _group_device_ids(gid) or []\n        today = today_ist_str()\n        labels, ent, exi = _hourly_from_logs(today, device_whitelist=members)\n        qr_ent_hourly, qr_exi_hourly = _qr_hourly_from_logs(\n            today, device_whitelist=members\n        )\n        per_dev, entry_total, exit_total, _ = _daily_totals(",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "analytics_range",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def analytics_range():\n    f = (request.args.get(\"from\") or \"\").strip()\n    t = (request.args.get(\"to\") or \"\").strip() or f\n    gid = request.args.get(\"group_id\") or request.args.get(\"gid\")\n    if not f:\n        return jsonify({\"ok\": False, \"error\": \"from (YYYY-MM-DD) required\"}), 400\n    try:\n        members = _group_device_ids(gid)\n        days = each_day_ist(f, t)\n        labels: List[str] = []",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "frs_verified",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def frs_verified():\n    \"\"\"\n    List of FRS verification events (most recent first) with person info.\n    ?q= search across name/email/contact/company/purpose\n    ?limit=, ?offset=\n    \"\"\"\n    qtext = (request.args.get(\"q\") or \"\").strip()\n    try:\n        offset = max(0, int(request.args.get(\"offset\") or 0))\n        limit = min(200, max(1, int(request.args.get(\"limit\") or 50)))",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "people_list",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def people_list():\n    search = (request.args.get(\"search\") or request.args.get(\"q\") or \"\").strip()\n    try:\n        offset = max(0, int(request.args.get(\"offset\") or 0))\n        limit = min(200, max(1, int(request.args.get(\"limit\") or 50)))\n    except Exception:\n        offset, limit = 0, 50\n    q: Dict[str, Any] = {}\n    if search:\n        q = {",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "verified_recent",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def verified_recent():\n    \"\"\"\n    Recent verified events across all devices, joined with person names.\n    Supports incremental reads with:\n      - ?limit=40 (default)\n      - ?after=<ISO timestamp>  (returns rows with ts_utc/timestamp > after)\n    Uses ETag; responds 304 when not changed.\n    \"\"\"\n    try:\n        logs = tcol(\"logs\")",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "nonverified_recent",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def nonverified_recent():\n    \"\"\"Recent non-verified attempts (for the bell panel).\"\"\"\n    try:\n        logs = tcol(\"logs\")\n        devmap = _device_index()\n        cur = (\n            logs.find({\"verified\": {\"$ne\": True}})\n            .sort([(\"ts_utc\", -1)])\n            .limit(int(request.args.get(\"limit\") or 20))\n        )",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "notif_summary",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def notif_summary():\n    \"\"\"Tiny summary for the bell badge (last 2 hours).\"\"\"\n    try:\n        logs = tcol(\"logs\")\n        cutoff = datetime.now(timezone.utc) - timedelta(hours=2)\n        nonver = logs.count_documents(\n            {\"verified\": {\"$ne\": True}, \"ts_utc\": {\"$gte\": cutoff}}\n        )\n        # we don't persist operator login logs here; approximate from users who logged in recently\n        users = _main_db()[\"users\"]",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "operators_logins_recent",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def operators_logins_recent():\n    \"\"\"Approximate operator/superadmin recent logins from users collection.\"\"\"\n    try:\n        users = _main_db()[\"users\"]\n        cur = (\n            users.find({\"last_login_at\": {\"$ne\": None}})\n            .sort([(\"last_login_at\", -1)])\n            .limit(int(request.args.get(\"limit\") or 20))\n        )\n        out = []",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "person_timeline",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def person_timeline(pid: str):\n    \"\"\"\n    Return person info + recent entry/exit timeline + last FRS verification.\n    Includes: name, email, contact, company, purpose, address, photo, last front.\n    \"\"\"\n    try:\n        ppl = mcol(\"people\")\n        ver = mcol(\"verifications\")\n        logs = tcol(\"logs\")\n        devmap = _device_index()",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "gate_session_get",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def gate_session_get():\n    \"\"\"Return current session if any (best-effort; not user-scoped).\"\"\"\n    try:\n        col = tcol(\"live_sessions\")\n        now = datetime.now(timezone.utc)\n        cur = col.find({\"expireAt\": {\"$gte\": now}}).sort([(\"updated_at\", -1)]).limit(1)\n        s = next(cur, None)\n        if not s:\n            return jsonify({\"ok\": True, \"turnstile_id\": None, \"mode\": None})\n        return jsonify(",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "gate_session_post",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def gate_session_post():\n    try:\n        js = request.get_json(force=True) or {}\n        tid = (js.get(\"turnstile_id\") or js.get(\"device_id\") or \"\").strip()\n        mode = (js.get(\"mode\") or \"entry\").strip().lower()\n        if not tid:\n            return jsonify({\"ok\": False, \"error\": \"turnstile_id required\"}), 400\n        s = _save_session(tid, mode)\n        return jsonify({\"ok\": True, \"turnstile_id\": s[\"device_id\"], \"mode\": s[\"mode\"]})\n    except Exception as e:",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "session_heartbeat",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def session_heartbeat():\n    try:\n        js = request.get_json(force=True) or {}\n        tid = (js.get(\"turnstile_id\") or js.get(\"device_id\") or \"\").strip()\n        mode = (js.get(\"mode\") or \"entry\").strip().lower()\n        if not tid:\n            return jsonify({\"ok\": False, \"error\": \"turnstile_id required\"}), 400\n        _save_session(tid, mode)\n        return jsonify({\"ok\": True})\n    except Exception as e:",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "session_release",
+        "kind": 2,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "def session_release():\n    try:\n        js = request.get_json(force=True) or {}\n        tid = (js.get(\"turnstile_id\") or js.get(\"device_id\") or \"\").strip()\n        mode = (js.get(\"mode\") or \"entry\").strip().lower()\n        if not tid:\n            return jsonify({\"ok\": False, \"error\": \"turnstile_id required\"}), 400\n        tcol(\"live_sessions\").delete_one({\"device_id\": tid, \"mode\": mode})\n        return jsonify({\"ok\": True})\n    except Exception as e:",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "bp",
+        "kind": 5,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "bp = Blueprint(\"live_api\", __name__, url_prefix=\"/api\")\n# ─────────────────────────────── DB helpers ───────────────────────────────\ndef _mongo_client():\n    url = os.getenv(\"MONGO_URL\", os.getenv(\"MONGO_URI\", \"mongodb://localhost:27017\"))\n    return MongoClient(url, serverSelectionTimeoutMS=3000)\ndef _main_db():\n    \"\"\"\n    Primary app DB (FRS people/users). Prefer handle injected by Flask app:\n      current_app.config[\"DB\"] = mongo_client[\"SailNextFRS\"]\n    Fallback to env:",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "IST",
+        "kind": 5,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "IST = timezone(timedelta(hours=5, minutes=30))\ndef today_ist_str() -> str:\n    return datetime.now(IST).date().isoformat()\ndef each_day_ist(f: str, t: str) -> List[str]:\n    d0 = datetime.fromisoformat(f).date()\n    d1 = datetime.fromisoformat(t).date()\n    if d1 < d0:\n        d0, d1 = d1, d0\n    out = []\n    cur = d0",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "SESSION_TTL_SEC",
+        "kind": 5,
+        "importPath": "backend.live_api",
+        "description": "backend.live_api",
+        "peekOfCode": "SESSION_TTL_SEC = 75  # must be > client heartbeat interval\ndef _save_session(turnstile_id: str, mode: str):\n    col = tcol(\"live_sessions\")\n    now = datetime.now(timezone.utc)\n    expire = now + timedelta(seconds=SESSION_TTL_SEC)\n    doc = {\n        \"device_id\": str(turnstile_id),\n        \"mode\": (mode or \"entry\").lower(),\n        \"updated_at\": now,\n        \"expireAt\": expire,",
+        "detail": "backend.live_api",
+        "documentation": {}
+    },
+    {
+        "label": "dashboard",
+        "kind": 2,
+        "importPath": "backend.operator_dash",
+        "description": "backend.operator_dash",
+        "peekOfCode": "def dashboard():\n    # hard-enforce module permission to prevent deep-linking\n    if not _has_module(\"operator\"):\n        from flask import abort\n        return abort(403)\n    return render_template(\"operator.html\", title=\"Operator Dashboard\")\n# ---- API ----\n@operator_bp.get(\"/operator/api/analytics/today\")\n@_require_login\ndef api_analytics_today():",
+        "detail": "backend.operator_dash",
+        "documentation": {}
+    },
+    {
+        "label": "api_analytics_today",
+        "kind": 2,
+        "importPath": "backend.operator_dash",
+        "description": "backend.operator_dash",
+        "peekOfCode": "def api_analytics_today():\n    if not _has_module(\"operator\"):\n        return jsonify({\"ok\": False, \"error\": \"Forbidden\"}), 403\n    now = _now_ist_dt()\n    today = now.date().isoformat()\n    hour_now = now.hour\n    hours_elapsed = max(1, hour_now + 1)\n    # ─────────────────────────────────────────────\n    # 1) Aggregate from t_logs (single pass)\n    # ─────────────────────────────────────────────",
+        "detail": "backend.operator_dash",
+        "documentation": {}
+    },
+    {
+        "label": "api_qr_lookup",
+        "kind": 2,
+        "importPath": "backend.operator_dash",
+        "description": "backend.operator_dash",
+        "peekOfCode": "def api_qr_lookup():\n    # hard-enforce module permission\n    if not _has_module(\"operator\"):\n        return jsonify({\"ok\": False, \"error\": \"Forbidden\"}), 403\n    js = request.get_json(force=True, silent=True) or {}\n    qr_raw = (js.get(\"qr\") or \"\").strip()\n    current_app.logger.info(\"QR_LOOKUP raw=%r\", qr_raw)\n    if not qr_raw:\n        return jsonify({\"ok\": False, \"error\": \"QR code required\"}), 400\n    # --- NORMALISE ---",
+        "detail": "backend.operator_dash",
+        "documentation": {}
+    },
+    {
+        "label": "operator_bp",
+        "kind": 5,
+        "importPath": "backend.operator_dash",
+        "description": "backend.operator_dash",
+        "peekOfCode": "operator_bp = Blueprint(\"operator\", __name__)\n# ---- small helpers ----\ndef _require_login(fn):\n    from functools import wraps\n    @wraps(fn)\n    def wrap(*a, **k):\n        if not session.get(\"logged_in\"):\n            return redirect(url_for(\"options_page\"))\n        return fn(*a, **k)\n    return wrap",
+        "detail": "backend.operator_dash",
+        "documentation": {}
+    },
+    {
+        "label": "health",
+        "kind": 2,
+        "importPath": "backend.relay_app",
+        "description": "backend.relay_app",
+        "peekOfCode": "def health():\n    return jsonify(ok=True, gpio=\"real\" if REAL_GPIO else \"simulated\")\n@app.route(\"/relay/Toggle\", methods=[\"POST\", \"GET\"])\ndef relay_toggle():\n    # Accept both JSON body and query params\n    js = {}\n    if request.is_json:\n        try:\n            js = request.get_json(force=True, silent=True) or {}\n        except Exception:",
+        "detail": "backend.relay_app",
+        "documentation": {}
+    },
+    {
+        "label": "relay_toggle",
+        "kind": 2,
+        "importPath": "backend.relay_app",
+        "description": "backend.relay_app",
+        "peekOfCode": "def relay_toggle():\n    # Accept both JSON body and query params\n    js = {}\n    if request.is_json:\n        try:\n            js = request.get_json(force=True, silent=True) or {}\n        except Exception:\n            js = {}\n    # Prefer explicit JSON; fall back to query args\n    pin = js.get(\"gpioPin\", request.args.get(\"gpioPin\", request.args.get(\"pin\")))",
+        "detail": "backend.relay_app",
+        "documentation": {}
+    },
+    {
+        "label": "index",
+        "kind": 2,
+        "importPath": "backend.relay_app",
+        "description": "backend.relay_app",
+        "peekOfCode": "def index():\n    return (\n        \"<h3>Relay API</h3>\"\n        '<p>POST /relay/Toggle  {\"gpioPin\":18,\"togglePeriod\":1}</p>'\n        \"<p>GET  /relay/Toggle?gpioPin=18&togglePeriod=1</p>\"\n        \"<p>/health</p>\"\n    ), 200\nif __name__ == \"__main__\":\n    host = os.getenv(\"HOST\", \"0.0.0.0\")\n    port = int(os.getenv(\"PORT\", \"5000\"))",
+        "detail": "backend.relay_app",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "backend.relay_app",
+        "description": "backend.relay_app",
+        "peekOfCode": "app = Flask(__name__)\nCORS(app)\nGPIO.setwarnings(False)\nGPIO.setmode(GPIO.BCM)\n# Keep track of pins we configured so we can reuse safely\n_configured = set()\n_cfg_lock = threading.Lock()\ndef _ensure_output(pin: int):\n    with _cfg_lock:\n        if pin not in _configured:",
+        "detail": "backend.relay_app",
+        "documentation": {}
+    },
+    {
+        "label": "_configured",
+        "kind": 5,
+        "importPath": "backend.relay_app",
+        "description": "backend.relay_app",
+        "peekOfCode": "_configured = set()\n_cfg_lock = threading.Lock()\ndef _ensure_output(pin: int):\n    with _cfg_lock:\n        if pin not in _configured:\n            GPIO.setup(pin, GPIO.OUT)\n            _configured.add(pin)\ndef _pulse(pin: int, seconds: float, active_low: bool = False):\n    \"\"\"Drive pin for 'seconds' then release. active_low means LOW=on, HIGH=off.\"\"\"\n    _ensure_output(pin)",
+        "detail": "backend.relay_app",
+        "documentation": {}
+    },
+    {
+        "label": "_cfg_lock",
+        "kind": 5,
+        "importPath": "backend.relay_app",
+        "description": "backend.relay_app",
+        "peekOfCode": "_cfg_lock = threading.Lock()\ndef _ensure_output(pin: int):\n    with _cfg_lock:\n        if pin not in _configured:\n            GPIO.setup(pin, GPIO.OUT)\n            _configured.add(pin)\ndef _pulse(pin: int, seconds: float, active_low: bool = False):\n    \"\"\"Drive pin for 'seconds' then release. active_low means LOW=on, HIGH=off.\"\"\"\n    _ensure_output(pin)\n    on, off = (0, 1) if active_low else (1, 0)",
+        "detail": "backend.relay_app",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_ACTIVE_LOW",
+        "kind": 5,
+        "importPath": "backend.relay_app",
+        "description": "backend.relay_app",
+        "peekOfCode": "DEFAULT_ACTIVE_LOW = _parse_bool(os.getenv(\"DEFAULT_ACTIVE_LOW\"), False)\n@app.get(\"/health\")\ndef health():\n    return jsonify(ok=True, gpio=\"real\" if REAL_GPIO else \"simulated\")\n@app.route(\"/relay/Toggle\", methods=[\"POST\", \"GET\"])\ndef relay_toggle():\n    # Accept both JSON body and query params\n    js = {}\n    if request.is_json:\n        try:",
+        "detail": "backend.relay_app",
+        "documentation": {}
+    },
+    {
+        "label": "DirectHTTPDriver",
+        "kind": 6,
+        "importPath": "backend.relay_drivers",
+        "description": "backend.relay_drivers",
+        "peekOfCode": "class DirectHTTPDriver:\n    def toggle(\n        self, base_url: str, pin: int, seconds: float, active_low: bool\n    ) -> Tuple[bool, str]:\n        base_http, paths, qvars = _http_candidates(base_url)\n        body = {\"gpioPin\": pin, \"togglePeriod\": seconds, \"activeLow\": bool(active_low)}\n        last_err = \"no candidates\"\n        for path in paths:\n            if not path.startswith(\"/\"):\n                path = \"/\" + path",
+        "detail": "backend.relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "LocalGPIODriver",
+        "kind": 6,
+        "importPath": "backend.relay_drivers",
+        "description": "backend.relay_drivers",
+        "peekOfCode": "class LocalGPIODriver:\n    def __init__(self, numbering=\"BCM\"):\n        self.numbering = numbering.upper()\n    def toggle(\n        self, _base, pin: int, seconds: float, active_low: bool\n    ) -> Tuple[bool, str]:\n        if RPI_GPIO is None:\n            return False, \"RPi.GPIO not available\"\n        try:\n            mode = RPI_GPIO.BCM if self.numbering == \"BCM\" else RPI_GPIO.BOARD",
+        "detail": "backend.relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "PigpioDriver",
+        "kind": 6,
+        "importPath": "backend.relay_drivers",
+        "description": "backend.relay_drivers",
+        "peekOfCode": "class PigpioDriver:\n    def toggle(\n        self, base_url: str, pin: int, seconds: float, active_low: bool\n    ) -> Tuple[bool, str]:\n        if PIGPIO is None:\n            return False, \"pigpio not installed\"\n        scheme, rest = parse_scheme(base_url)\n        host, port = (\n            (rest or \"\").split(\":\", 1) if \":\" in (rest or \"\") else (rest, \"8888\")\n        )",
+        "detail": "backend.relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "MqttDriver",
+        "kind": 6,
+        "importPath": "backend.relay_drivers",
+        "description": "backend.relay_drivers",
+        "peekOfCode": "class MqttDriver:\n    def toggle(\n        self,\n        base_url: str,\n        pin: int,\n        seconds: float,\n        active_low: bool,\n        device_id: str = None,\n        device_name: str = None,\n    ) -> Tuple[bool, str]:",
+        "detail": "backend.relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "resolve_env_base",
+        "kind": 2,
+        "importPath": "backend.relay_drivers",
+        "description": "backend.relay_drivers",
+        "peekOfCode": "def resolve_env_base(base: str) -> str:\n    \"\"\"\n    Allow base like '@LIVE/relay' or 'env://LIVE/relay' or '@LOCAL/relay'.\n    Falls back to given base if no token present.\n    \"\"\"\n    s = (base or \"\").strip()\n    if not s:\n        return s\n    if s.startswith(\"env://\"):\n        tag, rest = s.split(\"://\",1)[1].split(\"/\",1) if \"/\" in s.split(\"://\",1)[1] else (s.split(\"://\",1)[1],\"\")",
+        "detail": "backend.relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "parse_scheme",
+        "kind": 2,
+        "importPath": "backend.relay_drivers",
+        "description": "backend.relay_drivers",
+        "peekOfCode": "def parse_scheme(url: str) -> Tuple[str, str]:\n    if not url:\n        return \"\", \"\"\n    s = url.strip()\n    if \"://\" in s:\n        sch, rest = s.split(\"://\", 1)\n        return sch.lower(), rest\n    return s.lower(), \"\"\ndef _http_candidates(base: str):\n    base_http = base.rstrip(\"/\")",
+        "detail": "backend.relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "choose_driver",
+        "kind": 2,
+        "importPath": "backend.relay_drivers",
+        "description": "backend.relay_drivers",
+        "peekOfCode": "def choose_driver(base_url: str):\n    scheme, _ = parse_scheme(base_url)\n    if scheme in (\"\", \"http\", \"https\"):\n        return DirectHTTPDriver()\n    if scheme in (\"gpio\", \"local\"):\n        return LocalGPIODriver(os.getenv(\"RELAY_GPIO_NUMBERING\", \"BCM\"))\n    if scheme == \"pigpio\":\n        return PigpioDriver()\n    if scheme == \"mqtt\":\n        return MqttDriver()",
+        "detail": "backend.relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "RELAY_TOGGLE_PATH",
+        "kind": 5,
+        "importPath": "backend.relay_drivers",
+        "description": "backend.relay_drivers",
+        "peekOfCode": "RELAY_TOGGLE_PATH = os.getenv(\"RELAY_TOGGLE_PATH\", \"/relay/Toggle\")\nHTTP_TIMEOUT = float(os.getenv(\"RELAY_HTTP_TIMEOUT\", \"3.5\"))\nMQTT_URL = os.getenv(\"MQTT_URL\", \"\")  # e.g. mqtt://user:pass@broker:1883\nMQTT_PREFIX = os.getenv(\"MQTT_PREFIX\", \"turnstiles\")\nMQTT_QOS = int(os.getenv(\"MQTT_QOS\", \"1\"))\nLIVE_URL  = os.getenv(\"LIVE_URL\", \"\").rstrip(\"/\")\nLOCAL_URL = os.getenv(\"LOCAL_URL\", \"\").rstrip(\"/\")\ndef resolve_env_base(base: str) -> str:\n    \"\"\"\n    Allow base like '@LIVE/relay' or 'env://LIVE/relay' or '@LOCAL/relay'.",
+        "detail": "backend.relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "HTTP_TIMEOUT",
+        "kind": 5,
+        "importPath": "backend.relay_drivers",
+        "description": "backend.relay_drivers",
+        "peekOfCode": "HTTP_TIMEOUT = float(os.getenv(\"RELAY_HTTP_TIMEOUT\", \"3.5\"))\nMQTT_URL = os.getenv(\"MQTT_URL\", \"\")  # e.g. mqtt://user:pass@broker:1883\nMQTT_PREFIX = os.getenv(\"MQTT_PREFIX\", \"turnstiles\")\nMQTT_QOS = int(os.getenv(\"MQTT_QOS\", \"1\"))\nLIVE_URL  = os.getenv(\"LIVE_URL\", \"\").rstrip(\"/\")\nLOCAL_URL = os.getenv(\"LOCAL_URL\", \"\").rstrip(\"/\")\ndef resolve_env_base(base: str) -> str:\n    \"\"\"\n    Allow base like '@LIVE/relay' or 'env://LIVE/relay' or '@LOCAL/relay'.\n    Falls back to given base if no token present.",
+        "detail": "backend.relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "MQTT_URL",
+        "kind": 5,
+        "importPath": "backend.relay_drivers",
+        "description": "backend.relay_drivers",
+        "peekOfCode": "MQTT_URL = os.getenv(\"MQTT_URL\", \"\")  # e.g. mqtt://user:pass@broker:1883\nMQTT_PREFIX = os.getenv(\"MQTT_PREFIX\", \"turnstiles\")\nMQTT_QOS = int(os.getenv(\"MQTT_QOS\", \"1\"))\nLIVE_URL  = os.getenv(\"LIVE_URL\", \"\").rstrip(\"/\")\nLOCAL_URL = os.getenv(\"LOCAL_URL\", \"\").rstrip(\"/\")\ndef resolve_env_base(base: str) -> str:\n    \"\"\"\n    Allow base like '@LIVE/relay' or 'env://LIVE/relay' or '@LOCAL/relay'.\n    Falls back to given base if no token present.\n    \"\"\"",
+        "detail": "backend.relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "MQTT_PREFIX",
+        "kind": 5,
+        "importPath": "backend.relay_drivers",
+        "description": "backend.relay_drivers",
+        "peekOfCode": "MQTT_PREFIX = os.getenv(\"MQTT_PREFIX\", \"turnstiles\")\nMQTT_QOS = int(os.getenv(\"MQTT_QOS\", \"1\"))\nLIVE_URL  = os.getenv(\"LIVE_URL\", \"\").rstrip(\"/\")\nLOCAL_URL = os.getenv(\"LOCAL_URL\", \"\").rstrip(\"/\")\ndef resolve_env_base(base: str) -> str:\n    \"\"\"\n    Allow base like '@LIVE/relay' or 'env://LIVE/relay' or '@LOCAL/relay'.\n    Falls back to given base if no token present.\n    \"\"\"\n    s = (base or \"\").strip()",
+        "detail": "backend.relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "MQTT_QOS",
+        "kind": 5,
+        "importPath": "backend.relay_drivers",
+        "description": "backend.relay_drivers",
+        "peekOfCode": "MQTT_QOS = int(os.getenv(\"MQTT_QOS\", \"1\"))\nLIVE_URL  = os.getenv(\"LIVE_URL\", \"\").rstrip(\"/\")\nLOCAL_URL = os.getenv(\"LOCAL_URL\", \"\").rstrip(\"/\")\ndef resolve_env_base(base: str) -> str:\n    \"\"\"\n    Allow base like '@LIVE/relay' or 'env://LIVE/relay' or '@LOCAL/relay'.\n    Falls back to given base if no token present.\n    \"\"\"\n    s = (base or \"\").strip()\n    if not s:",
+        "detail": "backend.relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "LOCAL_URL",
+        "kind": 5,
+        "importPath": "backend.relay_drivers",
+        "description": "backend.relay_drivers",
+        "peekOfCode": "LOCAL_URL = os.getenv(\"LOCAL_URL\", \"\").rstrip(\"/\")\ndef resolve_env_base(base: str) -> str:\n    \"\"\"\n    Allow base like '@LIVE/relay' or 'env://LIVE/relay' or '@LOCAL/relay'.\n    Falls back to given base if no token present.\n    \"\"\"\n    s = (base or \"\").strip()\n    if not s:\n        return s\n    if s.startswith(\"env://\"):",
+        "detail": "backend.relay_drivers",
+        "documentation": {}
+    },
+    {
+        "label": "slugify",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def slugify(s: str) -> str:\n    import re\n    return re.sub(r\"[^a-z0-9]+\", \"-\", (s or \"\").strip().lower()).strip(\"-\")\ndef load_image_bytes_to_bgr(img_bytes: bytes):\n    arr = np.frombuffer(img_bytes, dtype=np.uint8)\n    bgr = cv2.imdecode(arr, cv2.IMREAD_COLOR)\n    if bgr is None and Image is not None:\n        bgr = np.array(Image.open(io.BytesIO(img_bytes)).convert(\"RGB\"))[:, :, ::-1]\n    return bgr\ndef assess_quality(bgr, bbox):",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "load_image_bytes_to_bgr",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def load_image_bytes_to_bgr(img_bytes: bytes):\n    arr = np.frombuffer(img_bytes, dtype=np.uint8)\n    bgr = cv2.imdecode(arr, cv2.IMREAD_COLOR)\n    if bgr is None and Image is not None:\n        bgr = np.array(Image.open(io.BytesIO(img_bytes)).convert(\"RGB\"))[:, :, ::-1]\n    return bgr\ndef assess_quality(bgr, bbox):\n    \"\"\"\n    Quick heuristics to refuse bad frames & simple spoof cuts.\n    bbox format: [x1,y1,x2,y2]",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "assess_quality",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def assess_quality(bgr, bbox):\n    \"\"\"\n    Quick heuristics to refuse bad frames & simple spoof cuts.\n    bbox format: [x1,y1,x2,y2]\n    \"\"\"\n    MIN_FACE_RATIO = float(os.getenv(\"MIN_FACE_RATIO\", \"0.50\"))\n    MIN_BLUR = float(os.getenv(\"MIN_BLUR\", \"80\"))\n    MIN_BRIGHT = float(os.getenv(\"MIN_BRIGHT\", \"0.12\"))\n    MAX_BRIGHT = float(os.getenv(\"MAX_BRIGHT\", \"0.85\"))\n    MIN_GRAD_STD = float(os.getenv(\"MIN_GRAD_STD\", \"8\"))",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "gate_login",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def gate_login():\n    return render_template(\"gate_login.html\", title=\"Gate Station Select\")\n@turn_bp.get(\"/gate\")\n@_require_login\ndef gate_station():\n    if not session.get(\"turn_device_id\"):\n        return redirect(url_for(\"turn.gate_login\"))\n    dev = _turns().find_one({\"_id\": ObjectId(session[\"turn_device_id\"])})\n    return render_template(\n        \"gate.html\",",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "gate_station",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def gate_station():\n    if not session.get(\"turn_device_id\"):\n        return redirect(url_for(\"turn.gate_login\"))\n    dev = _turns().find_one({\"_id\": ObjectId(session[\"turn_device_id\"])})\n    return render_template(\n        \"gate.html\",\n        title=\"Gate Station\",\n        gate_mode=session.get(\"turn_mode\", \"entry\"),\n        turnstile_id=session.get(\"turn_device_id\"),\n        turnstile_name=session.get(\"turn_device_name\"),",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "choose_turnstile",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def choose_turnstile(slug, mode):\n    mode = (mode or \"\").lower()\n    if mode not in (\"entry\", \"exit\"):\n        return abort(400)\n    dev = _turns().find_one({\"slug\": slugify(slug), \"enabled\": True})\n    if not dev:\n        return abort(404)\n    session[\"turn_mode\"] = mode\n    session[\"turn_device_id\"] = str(dev[\"_id\"])\n    session[\"turn_device_name\"] = dev[\"name\"]",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "gate_start",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def gate_start():\n    js = request.get_json(force=True)\n    tid = js.get(\"turnstile_id\")\n    prefer = (js.get(\"mode\") or \"entry\").lower()\n    try:\n        dev = _turns().find_one({\"_id\": ObjectId(tid), \"enabled\": True})\n    except Exception:\n        dev = None\n    if not dev:\n        return jsonify({\"ok\": False, \"error\": \"device not found\"}), 404",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_gate_session_get",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_gate_session_get():\n    return jsonify(\n        {\n            \"ok\": True,\n            \"mode\": session.get(\"turn_mode\"),\n            \"turnstile_id\": session.get(\"turn_device_id\"),\n            \"turnstile_name\": session.get(\"turn_device_name\"),\n        }\n    )\n@turn_bp.post(\"/api/gate/session\")",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_gate_session_set",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_gate_session_set():\n    js = request.get_json(force=True, silent=True) or {}\n    tid = js.get(\"turnstile_id\")\n    mode = (js.get(\"mode\") or \"entry\").lower()\n    try:\n        dev = _turns().find_one({\"_id\": ObjectId(tid), \"enabled\": True})\n    except Exception:\n        dev = None\n    if not dev:\n        return jsonify({\"ok\": False, \"error\": \"device not found\"}), 404",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_session_heartbeat",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_session_heartbeat():\n    return jsonify({\"ok\": True})\n@turn_bp.post(\"/api/session/release\")\n@_require_login\ndef api_session_release():\n    for k in (\"turn_device_id\", \"turn_device_name\", \"turn_mode\"):\n        session.pop(k, None)\n    return jsonify({\"ok\": True})\n# ────────────────────────────────────────────────────────────────────────────────\n# Public list for operators (id/name/base_url only)",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_session_release",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_session_release():\n    for k in (\"turn_device_id\", \"turn_device_name\", \"turn_mode\"):\n        session.pop(k, None)\n    return jsonify({\"ok\": True})\n# ────────────────────────────────────────────────────────────────────────────────\n# Public list for operators (id/name/base_url only)\n# ────────────────────────────────────────────────────────────────────────────────\n@turn_bp.get(\"/api/turnstiles_public\")\n@_require_login\ndef api_turnstiles_public():",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_turnstiles_public",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_turnstiles_public():\n    rows = []\n    for d in _turns().find({\"enabled\": True}).sort([(\"name\", 1)]):\n        rows.append(\n            {\n                \"_id\": str(d[\"_id\"]),\n                \"name\": d.get(\"name\"),\n                \"base_url\": d.get(\"base_url\") or \"\",\n            }\n        )",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_gate_verify_open",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_gate_verify_open():\n    FACE_THRESHOLD = current_app.config[\"FACE_THRESHOLD\"]\n    f = request.files.get(\"frame\")\n    if not f or not f.filename:\n        return jsonify({\"ok\": False, \"error\": \"no frame\"}), 400\n    frame_bytes = f.read()\n    mode = (request.form.get(\"mode\") or session.get(\"turn_mode\") or \"entry\").lower()\n    if mode not in (\"entry\", \"exit\"):\n        mode = \"entry\"\n    bgr = load_image_bytes_to_bgr(frame_bytes)",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "turnstiles_page",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def turnstiles_page():\n    return render_template(\"turnstiles.html\", title=\"Turnstiles\")\n@turn_bp.get(\"/api/turnstiles\")\n@_require_login\ndef api_turnstiles_list():\n    rows = []\n    for d in _turns().find().sort([(\"name\", 1)]):\n        tp = float(d.get(\"toggle_period\", 1.0))\n        en = bool(d.get(\"enabled\", True))\n        rows.append(",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_turnstiles_list",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_turnstiles_list():\n    rows = []\n    for d in _turns().find().sort([(\"name\", 1)]):\n        tp = float(d.get(\"toggle_period\", 1.0))\n        en = bool(d.get(\"enabled\", True))\n        rows.append(\n            {\n                \"_id\": str(d[\"_id\"]),\n                \"name\": d.get(\"name\"),\n                \"slug\": d.get(\"slug\"),",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_turnstiles_create",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_turnstiles_create():\n    js = request.get_json(force=True, silent=True) or {}\n    name = (js.get(\"name\") or \"\").strip()\n    base_url = (js.get(\"base_url\") or \"\").strip().rstrip(\"/\")\n    entry_pin = int(js.get(\"entry_pin\") or js.get(\"pin_entry\") or 18)\n    exit_pin = int(js.get(\"exit_pin\") or js.get(\"pin_exit\") or 25)\n    toggle_period = float(js.get(\"toggle_period\") or js.get(\"toggle_sec\") or 1.0)\n    enabled = js.get(\"enabled\")\n    if enabled is None:\n        enabled = bool(js.get(\"active\", True))",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_turnstiles_update",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_turnstiles_update(tid):\n    try:\n        _id = ObjectId(tid)\n    except Exception:\n        return jsonify({\"ok\": False, \"error\": \"bad id\"}), 400\n    js = request.get_json(force=True, silent=True) or {}\n    updates = {}\n    if \"name\" in js and js[\"name\"]:\n        updates[\"name\"] = js[\"name\"].strip()\n        updates[\"slug\"] = slugify(updates[\"name\"])",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_turnstiles_delete",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_turnstiles_delete(tid):\n    try:\n        _id = ObjectId(tid)\n    except Exception:\n        return jsonify({\"ok\": False, \"error\": \"bad id\"}), 400\n    _turns().delete_one({\"_id\": _id})\n    return jsonify({\"ok\": True})\n# Simple “assign person -> device” mapping (optional)\n@turn_bp.post(\"/api/assign_turnstile\")\n@_require_login",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_assign_turnstile",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_assign_turnstile():\n    js = request.get_json(force=True, silent=True) or {}\n    pid = js.get(\"person_id\")\n    did = js.get(\"device_id\")\n    if not pid or not did:\n        return jsonify({\"ok\": False, \"error\": \"person_id and device_id required\"}), 400\n    try:\n        _pid = ObjectId(pid)\n        _did = ObjectId(did)\n    except Exception:",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_turn_logs",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_turn_logs():\n    limit = int(request.args.get(\"limit\", \"50\"))\n    rows = []\n    for v in _c()[\"t_logs\"].find().sort([(\"_id\", -1)]).limit(limit):\n        rows.append(\n            {\n                \"timestamp\": v.get(\"timestamp\"),\n                \"mode\": v.get(\"mode\"),\n                \"device_name\": v.get(\"device_name\"),\n                \"name\": v.get(\"name\"),",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_turnstiles_pulse",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_turnstiles_pulse(tid):\n    where = (\n        (request.args.get(\"where\") or \"\").strip().lower()\n        or (request.get_json(silent=True) or {}).get(\"where\")\n        or \"entry\"\n    )\n    if where not in (\"entry\", \"exit\"):\n        return jsonify({\"ok\": False, \"error\": \"where must be entry|exit\"}), 400\n    try:\n        dev = _turns().find_one({\"_id\": ObjectId(tid)})",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_turnstiles_trigger",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_turnstiles_trigger():\n    js = request.get_json(force=True, silent=True) or {}\n    tid = js.get(\"turnstile_id\")\n    mode = (js.get(\"mode\") or \"entry\").lower()\n    if mode not in (\"entry\", \"exit\"):\n        return jsonify({\"ok\": False, \"error\": \"mode must be entry|exit\"}), 400\n    try:\n        dev = _turns().find_one({\"_id\": ObjectId(tid)})\n    except Exception:\n        return jsonify({\"ok\": False, \"error\": \"bad id\"}), 400",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "api_gate_qr_open",
+        "kind": 2,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "def api_gate_qr_open():\n    js = request.get_json(force=True, silent=True) or {}\n    # ---- RAW QR STRING FROM FRONTEND ----\n    qr_raw = (js.get(\"qr\") or \"\").strip()\n    mode = (js.get(\"mode\") or \"entry\").lower()\n    if mode not in (\"entry\", \"exit\"):\n        mode = \"entry\"\n    raw_tid = (js.get(\"turnstile_id\") or js.get(\"device_id\") or \"\").strip()\n    # Basic presence check\n    if not qr_raw or not raw_tid:",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "turn_bp",
+        "kind": 5,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "turn_bp = Blueprint(\"turn\", __name__)\n# ────────────────────────────────────────────────────────────────────────────────\n# Short-hands from app.config\n# ────────────────────────────────────────────────────────────────────────────────\ndef _c() -> dict:\n    \"\"\"All shared collections are mounted here by app.py\"\"\"\n    return current_app.config[\"COLLECTIONS\"]\ndef _fa():\n    return current_app.config[\"FACE_APP\"]\ndef _dbt():",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "FACE_THRESHOLD",
+        "kind": 5,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "FACE_THRESHOLD = None  # read from app.config in handler\nDEFAULT_ACTIVE_LOW = str(os.getenv(\"DEFAULT_ACTIVE_LOW\", \"false\")).strip().lower() in (\n    \"1\",\n    \"true\",\n    \"yes\",\n)\n# Movement cooldowns & debounces (seconds)\nENTRY_REENTRY_COOLDOWN = int(os.getenv(\"ENTRY_REENTRY_COOLDOWN\", \"30\"))  # after exit\nENTRY_DUP_COOLDOWN = int(os.getenv(\"ENTRY_DUP_COOLDOWN\", \"8\"))  # double entry bounce\nEXIT_DUP_COOLDOWN = int(os.getenv(\"EXIT_DUP_COOLDOWN\", \"8\"))  # double exit bounce",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_ACTIVE_LOW",
+        "kind": 5,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "DEFAULT_ACTIVE_LOW = str(os.getenv(\"DEFAULT_ACTIVE_LOW\", \"false\")).strip().lower() in (\n    \"1\",\n    \"true\",\n    \"yes\",\n)\n# Movement cooldowns & debounces (seconds)\nENTRY_REENTRY_COOLDOWN = int(os.getenv(\"ENTRY_REENTRY_COOLDOWN\", \"30\"))  # after exit\nENTRY_DUP_COOLDOWN = int(os.getenv(\"ENTRY_DUP_COOLDOWN\", \"8\"))  # double entry bounce\nEXIT_DUP_COOLDOWN = int(os.getenv(\"EXIT_DUP_COOLDOWN\", \"8\"))  # double exit bounce\n# ────────────────────────────────────────────────────────────────────────────────",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "ENTRY_REENTRY_COOLDOWN",
+        "kind": 5,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "ENTRY_REENTRY_COOLDOWN = int(os.getenv(\"ENTRY_REENTRY_COOLDOWN\", \"30\"))  # after exit\nENTRY_DUP_COOLDOWN = int(os.getenv(\"ENTRY_DUP_COOLDOWN\", \"8\"))  # double entry bounce\nEXIT_DUP_COOLDOWN = int(os.getenv(\"EXIT_DUP_COOLDOWN\", \"8\"))  # double exit bounce\n# ────────────────────────────────────────────────────────────────────────────────\n# Collections (with safe fallbacks)\n# ────────────────────────────────────────────────────────────────────────────────\ndef _presence():\n    \"\"\"\n    One document per person:\n      {",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "ENTRY_DUP_COOLDOWN",
+        "kind": 5,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "ENTRY_DUP_COOLDOWN = int(os.getenv(\"ENTRY_DUP_COOLDOWN\", \"8\"))  # double entry bounce\nEXIT_DUP_COOLDOWN = int(os.getenv(\"EXIT_DUP_COOLDOWN\", \"8\"))  # double exit bounce\n# ────────────────────────────────────────────────────────────────────────────────\n# Collections (with safe fallbacks)\n# ────────────────────────────────────────────────────────────────────────────────\ndef _presence():\n    \"\"\"\n    One document per person:\n      {\n        person_id, inside: bool,",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "EXIT_DUP_COOLDOWN",
+        "kind": 5,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "EXIT_DUP_COOLDOWN = int(os.getenv(\"EXIT_DUP_COOLDOWN\", \"8\"))  # double exit bounce\n# ────────────────────────────────────────────────────────────────────────────────\n# Collections (with safe fallbacks)\n# ────────────────────────────────────────────────────────────────────────────────\ndef _presence():\n    \"\"\"\n    One document per person:\n      {\n        person_id, inside: bool,\n        # on entry:",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    },
+    {
+        "label": "_gallery",
+        "kind": 5,
+        "importPath": "backend.turnstile",
+        "description": "backend.turnstile",
+        "peekOfCode": "_gallery = {\"vecs\": None, \"meta\": None, \"ts\": 0.0}\ndef _load_gallery():\n    vecs, meta = [], []\n    people = _c()[\"people\"]\n    for doc in people.find(\n        {},\n        {\n            \"embedding\": 1,\n            \"name\": 1,\n            \"company\": 1,",
+        "detail": "backend.turnstile",
+        "documentation": {}
+    }
+]

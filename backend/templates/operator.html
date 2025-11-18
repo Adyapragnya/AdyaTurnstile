@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/admin_dash.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/operator.css') }}">
+{% endblock %}
+
+{% block content %}
+<section class="panel operator-panel">
+    <div class="dash-head">
+        <h2 class="panel-title">SailNext | Operator Dashboard</h2>
+        <div class="muted small" id="opDate"></div>
+    </div>
+
+    <!-- KPI cards -->
+    <div id="summary"></div>
+
+    <!-- Charts row: compact line + pie -->
+    <div class="charts-row">
+        <div class="card chart-card">
+            <div class="card-head">
+                <h3>Entries &amp; Exits</h3>
+            </div>
+            <div class="card-body">
+                <canvas id="chartEntriesExits"></canvas>
+            </div>
+        </div>
+        <div class="card chart-card">
+            <div class="card-head">
+                <h3>Entry / Exit Summary</h3>
+            </div>
+            <div class="card-body">
+                <canvas id="chartSummary"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- Per-device table -->
+    <div class="card card-table">
+        <div class="card-head">
+            <h3>Per-Device Totals (Today)</h3>
+        </div>
+        <div class="card-body">
+            <div class="table-wrap responsive">
+                <table class="pretty-table table-striped table-bordered" id="tblDevices">
+                    <thead>
+                        <tr>
+                            <th>Device</th>
+                            <th>Entry</th>
+                            <th>Exit</th>
+                            <th>Total</th>
+                            <th>Scan</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- QR Scan Modal (camera first, then choose Entry/Exit) -->
+    <div class="modal-overlay" id="qrModal" hidden role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+        <div class="modal small">
+            <div class="modal-head">
+                <h3 id="qrModalTitle">Scan QR</h3>
+            </div>
+            <div class="modal-body">
+                <p class="muted small">
+                    Device: <span id="qrDeviceLabel"></span>
+                </p>
+
+                <video id="qrVideo" autoplay playsinline></video>
+                <canvas id="qrCanvas" hidden></canvas>
+
+                <div id="qrStatus" class="small muted" style="margin-top:6px;">
+                    Allow camera access and hold the QR in front of the camera.
+                </div>
+
+                <div id="qrPerson" class="small" style="margin-top:8px;display:none;">
+                    <div><b>Name:</b> <span id="qrPersonName"></span></div>
+                    <div><b>Company:</b> <span id="qrPersonCompany"></span></div>
+                    <div><b>Contact:</b> <span id="qrPersonContact"></span></div>
+                </div>
+
+                <form id="qrForm" style="margin-top:10px;display:none;">
+                    <input type="hidden" id="qrDeviceId" name="turnstile_id" />
+                    <input type="hidden" id="qrValue" name="qr" />
+
+                    <label for="qrMode" class="field-label">Action</label>
+                    <select id="qrMode" name="mode" class="input">
+                        <option value="entry">Entry</option>
+                        <option value="exit">Exit</option>
+                    </select>
+
+                    <div class="modal-actions" style="margin-top:10px;display:flex;gap:8px;">
+                        <button type="submit" class="btn primary">Open Gate</button>
+                        <button type="button" class="btn" id="qrClose">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+
+<script>
+    window.OP_QR_OPEN_URL = "{{ url_for('turn.api_gate_qr_open') }}";
+</script>
+
+<script type="module" src="{{ url_for('static', filename='js/operator_dash.js') }}"></script>
+{% endblock %}

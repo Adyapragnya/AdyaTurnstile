@@ -1,0 +1,31 @@
+# /srv/sailnext/docker-compose.yml
+version: "3.9"
+
+services:
+  sailnext_app:
+    build: .
+    container_name: sailnext_app
+    env_file: .env
+    restart: unless-stopped
+    volumes:
+      - insight_cache_sailnext:/root/.insightface
+    networks: [sailnext_net]
+
+  sailnext_caddy:
+    image: caddy:2-alpine
+    container_name: sailnext_caddy
+    restart: unless-stopped
+    # Bind ONLY to localhost so this Caddy is not public
+    ports:
+      - "127.0.0.1:18080:8080"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      - sailnext_app
+    networks: [sailnext_net]
+
+volumes:
+  insight_cache_sailnext: {}
+
+networks:
+  sailnext_net: {}

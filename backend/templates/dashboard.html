@@ -1,0 +1,152 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/admin_dash.css') }}">
+{% endblock %}
+
+{% block content %}
+<section class="panel">
+  <!-- Header -->
+  <div class="dash-head">
+    <h2 class="panel-title">Analytics & Control</h2>
+    <div class="header-right">
+      <div class="muted small" id="superDashDate"></div>
+      <div class="notif-bell" id="bell" aria-label="Notifications" title="Notifications">
+        <i class="fa-solid fa-bell"></i>
+        <span class="count" id="bellCount">0</span>
+        <div class="notif-panel" id="notifPanel">
+          <div class="tile">
+            <div class="section-title">Non-verified (latest)</div>
+            <div class="list" id="nonverList"></div>
+          </div>
+          <div class="tile" style="margin-top:8px">
+            <div class="section-title">Operator Logins (latest)</div>
+            <div class="list" id="loginList"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KPIs -->
+  <div class="cards-grid" style="margin-top:10px">
+    <div class="card kpi">
+      <div class="kpi-top"><i class="fa-solid fa-network-wired"></i></div>
+      <div class="kpi-title">Total Turnstiles</div>
+      <div class="kpi-value" id="kpiTurnstiles">–</div>
+    </div>
+    <div class="card kpi">
+      <div class="kpi-top"><i class="fa-solid fa-plug"></i></div>
+      <div class="kpi-title">Devices Connected Now</div>
+      <div class="kpi-value" id="kpiConnected">–</div>
+    </div>
+    <div class="card kpi good">
+      <div class="kpi-top"><i class="fa-solid fa-door-open"></i></div>
+      <div class="kpi-title">Total Entry</div>
+      <div class="kpi-value" id="kpiEntry">–</div>
+    </div>
+    <div class="card kpi info">
+      <div class="kpi-top"><i class="fa-solid fa-person-walking-arrow-right"></i></div>
+      <div class="kpi-title">Total Exit</div>
+      <div class="kpi-value" id="kpiExit">–</div>
+    </div>
+    <div class="card kpi">
+      <div class="kpi-top"><i class="fa-solid fa-hourglass-half"></i></div>
+      <div class="kpi-title">Avg Entry / hr</div>
+      <div class="kpi-value" id="kpiAvgEntry">–</div>
+    </div>
+    <div class="card kpi">
+      <div class="kpi-top"><i class="fa-solid fa-hourglass-half"></i></div>
+      <div class="kpi-title">Avg Exit / hr</div>
+      <div class="kpi-value" id="kpiAvgExit">–</div>
+    </div>
+  </div>
+
+  <!-- Main: Chart + Controls -->
+  <div class="card" style="margin-top:12px">
+    <div class="card-head">
+      <div class="row-between">
+        <h3>Entries & Exits</h3>
+        <div class="gbar">
+          <select id="dashMode" aria-label="Data Mode">
+            <option value="live">Go Live</option>
+            <option value="offline">Go Offline</option>
+          </select>
+
+          <span id="offlineRange" style="display:none; gap:6px; align-items:center">
+            <input id="fromDate" type="date" aria-label="From date"><span>to</span>
+            <input id="toDate" type="date" aria-label="To date">
+            <button id="btnLoadRange">Load</button>
+          </span>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <div style="height:260px"><canvas id="chartHourly" height="220"></canvas></div>
+    </div>
+  </div>
+
+  <!-- Verified Faces (recent) -->
+  <div class="card" style="margin-top:12px">
+    <div class="card-head row-between">
+      <h3>Verified Faces (recent)</h3>
+      <div class="gbar">
+        <input id="verifiedSearch" type="text" placeholder="Search name / company / email / contact">
+        <button id="btnRefreshVerified">Refresh</button>
+        <button id="btnExportCSV">CSV</button>
+        <button id="btnExportXLSX">Excel</button>
+        <button id="btnExportPDF">PDF</button>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="table-wrap" id="verifiedWrap">
+        <table class="pretty-table" id="verifiedTable">
+          <thead>
+            <tr>
+              <th style="width:1%"></th>
+              <th>Photo</th>
+              <th>Name</th>
+              <th>Company</th>
+              <th>Contact</th>
+              <th>Email</th>
+              <th>Verified At</th>
+              <th style="width:1%">Action</th>
+            </tr>
+          </thead>
+          <tbody id="verifiedTbody">
+            <tr>
+              <td colspan="10"><span class="spinner inline"></span> Loading…</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="verifiedMsg" class="muted small" style="margin-top:6px"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Person modal -->
+<div class="modal-overlay" id="personModal" aria-modal="true" role="dialog" hidden>
+  <div class="modal" style="--modal-max:760px">
+    <div class="modal-head">
+      <div style="font-weight:700">Person Detail</div>
+      <button class="close-x" id="personClose" title="Close" aria-label="Close">&times;</button>
+    </div>
+    <div class="modal-body" id="personBody"></div>
+  </div>
+</div>
+
+<!-- Page Loader -->
+<div id="pageLoader" class="page-loader" aria-live="polite">
+  <div class="spinner"></div>
+  <div class="loader-text">Loading dashboard…</div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.2/dist/jspdf.plugin.autotable.min.js"></script>
+<script src="{{ url_for('static', filename='js/admin_tabs.js') }}"></script>
+{% endblock %}

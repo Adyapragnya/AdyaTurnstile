@@ -1,0 +1,234 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+<style>
+  body.login-page {
+    overflow: hidden;
+  }
+
+  .login-full {
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    background: var(--bg-img) center/cover no-repeat fixed;
+  }
+
+  .center-wrap {
+    width: 100%;
+    padding: 16px;
+  }
+
+  .login-split {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    width: min(1100px, 96vw);
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, .25);
+    max-height: calc(100dvh - 72px);
+  }
+
+  @media (max-width: 900px) {
+    .login-split {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .login-hero {
+    background: #f8fafc;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .login-hero h2 {
+    font-size: clamp(20px, 2.6vw, 32px);
+    font-weight: 900;
+    letter-spacing: .04em;
+    margin: 0 0 10px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #0f1b3a;
+    font-family: cursive, sans-serif;
+  }
+
+  .login-hero img {
+    width: 100%;
+    max-width: 480px;
+    max-height: 40vh;
+    object-fit: contain;
+    margin-inline: auto;
+  }
+
+  .login-form-side {
+    background: #1f3b8a;
+    color: #fff;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+  }
+
+  .login-form-card {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .login-form-card .title {
+    font-size: 24px;
+    font-weight: 800;
+    margin: 0 0 4px;
+  }
+
+  .login-form-card .muted {
+    opacity: .9;
+    margin-bottom: 16px;
+  }
+
+  .btn-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .btn,
+  .btn:link,
+  .btn:visited {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    padding: 0 28px;
+    border-radius: 9999px;
+    font-weight: 800;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+    user-select: none;
+    border: 0;
+    transition: transform .06s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease;
+  }
+
+  .btn--primary {
+    color: #0f1b3a;
+    background: linear-gradient(180deg, #e4e8ff 0%, #becaff 100%);
+    box-shadow: 0 8px 0 rgba(0, 0, 0, .15), 0 0 0 1.5px rgba(255, 255, 255, .45) inset;
+  }
+
+  .btn--primary:hover {
+    transform: translateY(-1px);
+  }
+
+  .btn--primary:active {
+    transform: translateY(0);
+    box-shadow: 0 5px 0 rgba(0, 0, 0, .18), 0 0 0 1.5px rgba(255, 255, 255, .55) inset;
+  }
+
+  .btn--outline {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.10);
+    border: 1.5px solid rgba(255, 255, 255, .55);
+    box-shadow: 0 6px 0 rgba(0, 0, 0, .12);
+  }
+
+  .btn--outline:hover {
+    background: rgba(255, 255, 255, 0.18);
+    transform: translateY(-1px);
+  }
+
+  .field.pill input {
+    width: 100%;
+    height: 48px;
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, .35);
+    background: rgba(255, 255, 255, .92);
+    padding: 0 16px;
+    outline: none;
+  }
+
+  .footer-text {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #fff;
+  }
+
+  .footer-text a {
+    color: #fff;
+    text-decoration: underline;
+  }
+
+  @media (max-height: 680px) {
+    .login-split {
+      max-height: calc(100dvh - 56px);
+    }
+
+    .login-hero {
+      padding: 12px;
+    }
+
+    .login-hero img {
+      display: none;
+    }
+
+    .login-form-side {
+      padding: 16px;
+    }
+
+    .login-form-card .title {
+      font-size: 20px;
+    }
+  }
+</style>
+{% endblock %}
+
+{% block header %}{% endblock %}
+{% block body_class %}login-page{% endblock %}
+{% block main_class %}login-main{% endblock %}
+
+{% block content %}
+{% set _module = module or 'control-room' %}
+{% set _title = module_title or {'turnstile':'TURNSTILE','frs':'F.R.S','control-room':'CONTROL
+ROOM','operator':'OPERATOR'}[_module] %}
+{% set _hero = hero_img or 'assets/login-bg.png' %}
+
+<section class="login-full" style="--bg-img: url('{{ url_for('static', filename='assets/login-bg.png') }}');">
+  <div class="center-wrap">
+    <div class="login-split">
+      <div class="login-hero">
+        <h2>{{ _title }}</h2>
+        <img src="{{ url_for('static', filename=_hero) }}" alt="{{ _title }}">
+      </div>
+      <div class="login-form-side">
+        <div class="login-form-card">
+          <div class="title">Hello!</div>
+          <div class="muted">Let’s login to your account</div>
+
+          {% if error %}
+          <div class="alert error">{{ error }}</div>
+          {% endif %}
+
+          <form class="stack" method="post" action="{{ post_url }}">
+            <div class="field pill"><input name="username" placeholder="Username" required></div>
+            <div class="field pill"><input name="password" type="password" placeholder="Password" required></div>
+            <div class="btn-row">
+              <button class="btn btn--primary" type="submit">Login</button>
+              <a class="btn btn--outline" href="{{ url_for('options_page') }}">Cancel</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <p class="footer-text">
+      Copyright ©
+      <script>document.write(new Date().getFullYear());</script>
+      All rights reserved to
+      <a href="https://www.adyapragnya.com/" target="_blank" rel="noopener">Adyapragnya Technologies Pvt. Ltd.</a>
+    </p>
+  </div>
+</section>
+{% endblock %}

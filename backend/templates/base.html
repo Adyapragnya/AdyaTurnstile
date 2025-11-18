@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ title or "SailNext" }}</title>
+
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='assets/BlackCat-logo.png') }}">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  {% block extra_css %}{% endblock %}
+</head>
+
+<body class="{% block body_class %}{% endblock %}">
+  {% set is_logged = session.get('logged_in') %}
+  {% set uname = session.get('username','') %}
+  {% set role = (session.get('role','') or '') %}
+  {% set modules = session.get('modules') or [] %}
+  {% set is_super = (uname|lower) == PROTECTED_SUPERADMIN_LOWER %}
+
+  {% block header %}
+  <header class="topnav">
+    <div class="nav-left">
+      <a class="brand" href="{{ url_for('options_page') }}">
+        <img src="{{ url_for('static', filename='assets/BlackCat-logo.png') }}" alt="SailNext" />
+        <span>SailNext</span>
+      </a>
+
+      {% if is_logged %}
+      {% if is_super %}
+      <div class="menu">
+        {% if has_ep('ctrl.super_dashboard') %}
+        <a href="{{ url_for('ctrl.super_dashboard') }}"><i class="fa-solid fa-chart-line"></i> Live Analytics</a>
+        {% endif %}
+
+        {% if has_ep('operator.dashboard') %}
+        <a href="{{ url_for('operator.dashboard') }}"><i class="fa-solid fa-gauge"></i> Operator</a>
+        {% endif %}
+
+        {% if has_ep('turn.gate_login') %}
+        <a href="{{ url_for('turn.gate_login') }}"><i class="fa-solid fa-door-open"></i> Gate Station</a>
+        {% endif %}
+
+        {% if has_ep('frs.reg') %}
+        <a href="{{ url_for('frs.reg') }}"><i class="fa-solid fa-camera"></i> FRS Registry</a>
+        {% endif %}
+
+        {% if has_ep('turn.turnstiles_page') %}
+        <a href="{{ url_for('turn.turnstiles_page') }}"><i class="fa-solid fa-gears"></i> Turnstiles</a>
+        {% endif %}
+
+        {% if has_ep('admin_users_page') %}
+        <a href="{{ url_for('admin_users_page') }}"><i class="fa-solid fa-users-gear"></i> User Management</a>
+        {% endif %}
+      </div>
+      {% else %}
+      <div class="menu">
+        {% if 'control' in modules and has_ep('ctrl.super_dashboard') %}
+        <a href="{{ url_for('ctrl.super_dashboard') }}"><i class="fa-solid fa-chart-line"></i> Live Analytics</a>
+        {% endif %}
+
+        {% if 'operator' in modules and has_ep('operator.dashboard') %}
+        <a href="{{ url_for('operator.dashboard') }}"><i class="fa-solid fa-gauge"></i> Operator</a>
+        {% endif %}
+
+        {% if 'turnstile' in modules and has_ep('turn.gate_login') %}
+        <a href="{{ url_for('turn.gate_login') }}"><i class="fa-solid fa-door-open"></i> Gate Station</a>
+        {% endif %}
+        {% if 'turnstile' in modules and has_ep('turn.turnstiles_page') %}
+        <a href="{{ url_for('turn.turnstiles_page') }}"><i class="fa-solid fa-gears"></i> Turnstiles</a>
+        {% endif %}
+
+        {% if 'frs' in modules and has_ep('frs.reg') %}
+        <a href="{{ url_for('frs.reg') }}"><i class="fa-solid fa-camera"></i> FRS Registry</a>
+        {% endif %}
+
+        {% if ('users' in modules or role in ('admin',)) and has_ep('admin_users_page') %}
+        <a href="{{ url_for('admin_users_page') }}"><i class="fa-solid fa-users-gear"></i> User Management</a>
+        {% endif %}
+      </div>
+      {% endif %}
+      {% endif %}
+    </div>
+
+    <div class="nav-right">
+      {% if is_logged %}
+      <div class="pill muted">
+        <i class="fa-regular fa-user"></i>
+        <span>{{ uname }}</span>
+        <span class="sep">•</span>
+        <span>{{ role|title }}</span>
+      </div>
+
+      {% if (is_super or session.get('bulk_enabled')) and has_ep('frs.api_bulk_template') %}
+      <button id="btnBulk" class="btn btn-sm">
+        <i class="fa-solid fa-file-arrow-up"></i> Bulk Upload
+      </button>
+      {% endif %}
+
+      <a class="btn btn-sm outline" href="{{ url_for('logout') }}">Logout</a>
+      {% else %}
+      <a class="btn btn-sm outline" href="{{ url_for('options_page') }}">Modules</a>
+      {% endif %}
+    </div>
+  </header>
+  {% endblock %}
+
+  <main class="{% block main_class %}container{% endblock %}">
+    {% block content %}{% endblock %}
+
+    {% if is_logged and (is_super or session.get('bulk_enabled')) and has_ep('frs.api_bulk_template') %}
+    <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="bulkTitle">
+      <div class="modal-content" style="position:relative; max-width:560px; width:92%;">
+        <button id="modalClose" class="modal-close" type="button" aria-label="Close">&times;</button>
+        <h3 id="bulkTitle" class="section-title" style="margin:0 0 8px;">Bulk Upload — People</h3>
+        <p class="muted" style="margin:0 0 12px;">
+          Upload a <b>.zip</b> containing one Excel (use template) and photos.<br>
+          The Excel must include columns like <b>Name, Contact, Company, QR</b>
+          (QR is the text encoded in the person&#39;s QR code).
+        </p>
+
+        <div style="display:flex; gap:8px; margin:0 0 12px;">
+          <a class="btn outline" href="{{ url_for('frs.api_bulk_template') }}">
+            <i class="fa-solid fa-file-excel"></i> Download Template (with QR column)
+          </a>
+
+        </div>
+        <form id="bulkForm" enctype="multipart/form-data">
+          <input type="file" name="file" accept=".zip" required />
+          <div style="display:flex; gap:8px; margin-top:10px;">
+            <button type="submit" class="btn primary">
+              <i class="fa-solid fa-upload"></i> Upload
+            </button>
+          </div>
+        </form>
+        <div id="bulkResult" style="margin-top:12px;"></div>
+      </div>
+    </div>
+    {% endif %}
+  </main>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="{{ url_for('static', filename='js/common.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+
+</html>

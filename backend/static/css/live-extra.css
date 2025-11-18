@@ -1,0 +1,36 @@
+/* Stronger blur + dim outside the oval */
+.video-wrap.oval {
+    --cx: 50%;
+    --cy: 50%;
+    --rx: 42%;
+    --ry: 52%;
+}
+
+.oval-veil {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: rgba(0, 0, 0, .12);
+    /* stronger, smoother blur */
+    backdrop-filter: blur(16px) brightness(.90) contrast(.9) saturate(.9);
+    -webkit-backdrop-filter: blur(16px) brightness(.90) contrast(.9) saturate(.9);
+    mask: radial-gradient(ellipse var(--rx) var(--ry) at var(--cx) var(--cy),
+            transparent 98%, black 100%);
+    -webkit-mask: radial-gradient(ellipse var(--rx) var(--ry) at var(--cx) var(--cy),
+            transparent 98%, black 100%);
+}
+
+/* phones/tablets: slightly wider oval so face fills it comfortably */
+@media (max-width:1024px) {
+    .video-wrap.oval {
+        --rx: 48%;
+        --ry: 56%;
+    }
+}
+
+@media (max-width:640px) {
+    .video-wrap.oval {
+        --rx: 50%;
+        --ry: 52%;
+    }
+}
